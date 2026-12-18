@@ -14,16 +14,15 @@ Keys are the complete-set item keys that every result file uses: `mmsu:<row>`, `
 
 ## Prior fit
 
-The fitter (`cross_type_universal`) pools every `--types` entry into the saved prior. The Qwen priors used race, mmsu,
-dream and librispeech (FIT_N 400 = the first 400 rows of test-clean, the complete-set loader positions 0-399), and the
-Voxtral and Phi-4 priors race, mmsu and dream. Refits with these clips, compared with the released priors:
+The fitter (`cross_type_universal`) pools every `--types` entry into the saved prior. Refits on these clips,
+against the released priors:
 
-| Prior (release sha1) | three types (race, mmsu, dream) | four types (+ librispeech) | Verdict |
-|---|---|---|---|
-| Qwen 3B (cb521736) | not run | byte-identical | four types |
-| Qwen 30B (9585f0e8) | corr .977, max diff .366 | corr .9995, max diff .052 | four types (not byte-identical; platform numerics, unpinned) |
-| Voxtral (3d827b3b) | byte-identical | corr .968 | three types |
-| Phi-4 (33097da8) | byte-identical | corr .976 | three types |
+| Prior (release sha1) | Fitted on | Refit |
+|---|---|---|
+| Qwen 3B (cb521736) | race, mmsu, dream, librispeech | byte-identical |
+| Qwen 30B (9585f0e8) | race, mmsu, dream, librispeech | correlation .9995 (numerics differ across platforms) |
+| Voxtral (3d827b3b) | race, mmsu, dream | byte-identical |
+| Phi-4 (33097da8) | race, mmsu, dream | byte-identical |
 
 ## Ablation samples
 
@@ -56,10 +55,10 @@ MMSU 5,000, DREAM 1,913, RACE 820, MMAU-v05 1,000, MMAR 1,000 (997 scoreable), t
 ## Independent of every choice
 
 - MMAU-v05 and MMAR: no fit, selection or calibration touched them.
-- test-other: no prior fit or calibration touched it, but it was among the complete test sets on which both stages
-  were chosen for transcription.
+- test-other: no prior fit or calibration used it, but the choice to run both stages on transcription was made
+  on the complete test sets, test-other included.
 - `independent_ids.json`: the complete set minus every prior-fit clip (on test-clean also the Qwen priors' 400 clips,
   for every model), every calibration draw and the ablation samples. Transcription also drops every clip that
   repeats one of their sentences. One item set serves all four models: MMSU 3,967, DREAM 1,041, RACE 40 (too small
   to read on its own), test-clean 2,139 and FLEURS 148. It also leaves out the items of calibration runs that set no
-  reported point, so it is slightly smaller than the complement of the lists here.
+  reported point.

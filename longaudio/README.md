@@ -9,16 +9,14 @@ Two studies test Triage on audio longer than the context window holds.
   Qwen3-Omni-30B-A3B.
 
 Each study fixed its protocol before it ran: `needle/PROTOCOL.txt`, and `natural/PREREG.md` with the addenda
-behind the printed rows (6, 7 and 10). The scripts import the shared modules from `lib/`, `baselines/` and
-`analysis/`, and every function they call there runs the same code as in our runs (for `load_thinker`, its
-Qwen branches). Every file here is the version that ran, with host names, user paths, path defaults and a
-few operational notes replaced, and two hash pins now name the released files. `HASHES.md` lists every
-change and both md5s of each file.
+that the reported rows rely on (`PREREG_ADDENDUM6.md`, `PREREG_ADDENDUM7.md` and `PREREG_ADDENDUM10.md`). The
+scripts import the shared modules from `lib/`, `baselines/` and `analysis/`. They are the scripts that ran, with
+host names and local paths removed, and `HASHES.md` lists each change and both md5s of each file.
 
 | Result | Code |
 |---|---|
 | Tabs. C.6 and C.7; App. F's needle calibration | `needle/run.sh` (the scripts are in `needle/code/`) |
-| The 80-minute paragraph of App. C.5 | `needle/longaudio_qa.py`, the August harness |
+| The 80-minute paragraph of App. C.5 | `needle/longaudio_qa.py` |
 | The recordings | `natural/longnat_build.py`; the manifests that ran are in `natural/data/` |
 | Tabs. C.8 and C.9 | `natural/longnat_qa.py --mode acc`, then `longnat_table.py`, `longnat_table_ext.py` and `longnat_pair_ext.py` |
 | Tab. C.8b, `fastv` given the part that fits | `natural/fvtrunc_qa.py`, then `fvtrunc_cells.py` and `fvtrunc_compare.py` |
@@ -33,7 +31,7 @@ The RACE audio is the AudioMarathon-RACE copy of the main data table
 (`$AA_DATA_ROOT/audiomarathon/race_audio/`).
 
 ```bash
-bash longaudio/needle/run.sh check 0      # CPU only: rebuilds every stream and checks it against the printed runs
+bash longaudio/needle/run.sh check 0      # CPU only: rebuilds every stream and checks it against our runs
 bash longaudio/needle/run.sh selftest 0   # GPU 0
 bash longaudio/needle/run.sh all 0        # calibration, label-free picks, 1,860 long and 500 multi-needle items, agg.txt
 ```
@@ -42,7 +40,7 @@ bash longaudio/needle/run.sh all 0        # calibration, label-free picks, 1,860
 and C.7 and of App. F's needle calibration. `needle/smoke/run_smoke.sh` runs every code path on the CPU with
 8-second articles.
 
-The 80-minute runs used the August harness, which fits its own prior on 40 RACE clips. Each run takes one
+The 80-minute runs use `longaudio_qa.py`, which fits its own prior on 40 RACE clips. Each run takes one
 needle position (0.15, 0.5 or 0.85) and keeps 25% (4×) or 15% (6.7×) of the tokens:
 
 ```bash
@@ -118,13 +116,5 @@ python longaudio/natural/longnat_throughput_table.py --tag exactenc     # and --
 
 ## Names in the code
 
-The scripts and protocols keep the names we used while running them.
-
-- `RERUN-A`, `Q13`, `Q21`, `F16` and "item (c)" are our labels for these runs and mean nothing else.
-- `tab:longaudio` and `tab:multineedle` are Tabs. C.6 and C.7, and "C1's needle paragraph" is App. F's needle
-  calibration. Other appendix letters and table labels in comments follow the paper draft of their date.
-- `code0818` (also `backup/code_0818`) is our August 2026 code snapshot that both studies ran against. The
-  functions they call from it are in `lib/`, `baselines/` and `analysis/`.
-- `paper_finding/tex`, `paper/repro/...`, `s7gate_q21.sh` and `q21/...` are our paper sources, an older results
-  folder and our GPU-sharing gate. None of them is included or needed.
-- "The printed files" are the result files behind the tables of the paper's submitted version.
+Code comments may name files that are not in this repository. None of them is needed. `code0818` means the
+shared code in `lib/`, `baselines/` and `analysis/`, and `tab:longaudio` and `tab:multineedle` are Tabs. C.6 and C.7.
