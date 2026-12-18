@@ -1,0 +1,190 @@
+Q21 RERUN-A item (c) Q13/F16 "needle": tab:longaudio, tab:multineedle and C1's needle paragraph, re-run with the DEPLOYED Triage
+(frozen universal prior + Stage 2 over every prompt row after the audio, label-free operating points).
+Written 2026-09-23 17:50 CDT, before any GPU run of this code. Nothing below changes after a result is seen; a deviation found later is
+appended to section 10 with its time and reason, before the result it affects is looked at.
+
+1. PRINTED VALUES AND THEIR SOURCES (paper_finding/tex, read-only)
+(a) tab:longaudio (appendix/D-cross-architecture.tex:225), accuracy at 20/25/30/35/40/45 min, n 100 per duration and needle position
+    (.15/.5/.85), 1,800 questions: oracle .847/.857/.873/.803/.800/.843 (mean .837); chunked full audio .730 at 20 min, fails 100/100 past;
+    single call .513/.500/.497/.410/.470/.500 (.482); voting .700/.717/.740/.667/.677/.733 (.706); Triage (1 forward, N/4)
+    .720/.730/.733/.600/.693/.710 (.698).
+    D:183 ".698 against .706, at a twentieth to a forty-fifth of the language-model forwards"; we lead at 20, 25, 40 min; voting leads by
+    .007 at 30 and .023 at 45. D:185 -.067 at 35 min; "five needle positions ... give -.068"; at 40 min .693 vs .677.
+    Source: the keep-.25 files longaudio_qa_pos{15,50,85}_*.json of 08-11 in our archive of the August runs
+    (RESULTS_MANIFEST.md:48; n_items 100 each; some hold several durations in 'rows'), written by the Aug-11 harness, which is not on disk
+    (section 2).
+(b) tab:multineedle (D:194), 20 min, k = 1/2/3/4/8 needles, n 100 each: full .71/.52/.40/.38/.09; Triage .74/.48/.34/.35/.09;
+    pooling .48/.24/.11/.08/.00; truncation .44/.16/.09/.09/.00. D:209 "85-104% of full audio"; pooling and truncation 46% and 31% at k=2.
+    D:211 oracle .86 at k=1 to .12 at k=8 (excluded from the table).
+    Source: the archive's longaudio_qa_mn{1,2,4}_20m_n100.json and ..._mn{3,8}_..., 08-13, backup/code_0818/longaudio_qa.py
+    (md5 233a88da).
+(c) body/04-triage.tex:136: "The 3B's context window holds 21.8 minutes of audio, and cutting the tokens 2.86x raises that to about 62
+    minutes. On needle-in-a-haystack QA over six durations out to 45 minutes, a single forward pass over compressed audio matches per-minute
+    window voting, which needs tens of passes."
+(d) appendix/C1-design-sweeps.tex:57-63: "We ran the calibration of Sec. deployment on it"; the rule printed at C1:59 is label-based
+    (reference = full audio, or voting past the context limit; r2 = smallest keep within .05 of the reference; r1 = best-scoring shortlist
+    at that r2); picks .50/.25 at 10 and 20 min, .40/.10 at 30, .20/.10 at 45; held-out Stage 2 minus Stage 1 +.033/+.033/+.067/+.133;
+    sweep band +.003 to +.058; "+.000 in all eight such cases"; p = .125, SE ~ .084; twelve cases 9+ 1 zero 2- (p .065).
+    Source: paper/repro/results/needle_v2/{cal,test}_r2-{10,25}_m{1,2,4}.json (11 files), code/longaudio_qa.py (md5 563a9d2d) with Stage 2
+    over the LAST 8 rows and the in-run prior, picked by code/needle_cal_pick.py (md5 a62712d0).
+
+2. SPLIT (coordinator's rule: each re-run uses the split of the file whose printed value it replaces; recorded in meta.json before any result)
+    tab:longaudio   the Aug-11 files: OLD selection (bases pool[(qi*7 + 13m) % max(1, len(pool) - need)], fillers pool[(qi*7 + 1 + j) %
+                    len(pool)], need = ceil(dur/150) + 1, no de-duplication), qi 0..99, needle at .15/.5/.85.
+    tab:multineedle the Aug-13 files: the same OLD selection with k bases, 1200 s, needles at (m+1)/(k+1), qi 0..99.
+    C1              the needle_v2 files: SEL selection (numpy default_rng(12345) permutation of len(pool) - 19 = 178; bases pool[SEL[(qi k + m)
+                    % 178]]; fillers skip the bases), cal = offset 0 (items 0..29), held-out = offset 100 (items 100..129), needle at .5.
+    RACE: the 237 unique articles of race_benchmark.json with audio (load_race order); items[:40] fit the in-run prior; pool = items[40:] = 197.
+    Verification: the printed files are aggregate-only (no per-item ids), so per-item agreement cannot be checked. precheck_pool.py (md5
+    3db00d28) rebuilds every printed stream from the audio headers and each harness's selection code and compares the per-file fingerprints
+    the printed files do store (first item's tokens_full; per-item means of the voting forwards and tokens, which depend on WHICH articles were
+    drawn once streams run short at >= 30 min; SEL keep-.10/.25 counts): ALL FINGERPRINTS MATCH: True. The Aug-11 files match only under
+    two properties of that harness, found by precheck_variants.py: tokens_full assumed 1500 per minute and a fixed 1500-token voting window
+    (backup/code_0818 uses the measured rate and round(TPS*60)). tab:multineedle's check is weak: every printed stream is 30000 tokens.
+    Mixed splits: none within a table. The SEL extension of the long mode (offset 100, 30 and 45 min) is C1's held-out block.
+    needle_meta.py writes this record, the precheck log and its sha1, and the article plan (needle_overlap.py) into meta.json before any
+    GPU result; run.sh refuses to run a GPU phase if results exist without meta.json.
+
+3. HOW THE LABEL-FREE RULE APPLIES (fixed now, before any result; needle_pick.py implements it)
+    Rule (04-triage.tex:25, C2-calibration.tex:3): self-consistency with the model's own full-audio output.
+    signal   answer fidelity. p = softmax over the 4 letter logits (' A'..' D', the needle harness's CAND); a_full = argmax of the full-audio
+             logits (ask()'s rule); drop(cell) = mean over clips of p_full[a_full] minus mean of p_cell[a_full]. Gold letters are stored in the
+             cal records but needle_pick.py never reads them.
+    splits   cal (offset 0) and held-out (offset 100), 30 clips each per duration; the drop is taken on the WORSE of the two.
+    Step 1   r2 = the smallest r2 on the grid with drop(r1 = 1.0, r2) <= budget; none passes -> the gentlest (largest) r2, flagged.
+    Step 2   r1 = the smallest r1 on the grid with r2 < r1 < 1 and drop(r1, r2) <= budget; none passes -> the gentlest r1, flagged.
+    budgets  .08 conservative, .20 aggressive; "under" read as <=, as pick_ops.py compares.
+    grid     r1 {.35, .50, .65, .85, 1.0} x r2 {.10, .20, .25, .35, .45, .55, .65}, r2 < r1: 28 two-stage cells per clip (the 7 r1 = 1.0 cells
+             are Step 1's), plus 7 Stage-1-only cells (universal prior, keep r2) and the full-audio forward.
+    Where it applies: 10 and 20 min (600 and 1200 s), where full audio fits; one pick per duration and budget. These are C1's replacement
+    picks at 10 and 20 min.
+    Where it cannot be applied faithfully: past 21.8 min, for three reasons. (i) No full-audio output exists (the stream overflows 32,768
+    positions), so the signal is undefined. (ii) Step 1's candidates have r1 = 1.0, a shortlist of the whole stream, which overflows the same
+    budget. (iii) Substituting voting as the reference, as C1's printed rule did, changes the signal: voting's answer is another output with
+    its own errors, not the model's full-audio answer. So no pick is made at 25-45 min: the 20-min picks transfer, unchanged, to every
+    long-mode duration (20-45 min) and to the multi mode (20 min; the rule is not re-run per k, and the printed table used one operating point
+    for every k). This is reported as a transfer, not as the rule applied at those durations.
+    Report only: picks on the pooled 10+20-min clips; pick_ops.py (backup/code_0818, md5 f56856d1, verbatim) with sc = fidelity drop and
+    with sc = disagreement (its Step 2 differs from the paper text); one reading of C1's printed label rule on the same cells (section 4).
+
+4. WHAT IS REPORTED (definitions fixed now; needle_agg.py)
+    accuracy     the harness's 'ok': an item counts when its arm answers every question it asks (one needle: one question; k needles: all k,
+                 asked in order, stopping at the first wrong one, which leaves the outcome unchanged). A context overflow counts as wrong and is
+                 also tallied as a context failure.
+    tab:longaudio  old selection only: per duration the mean over the three positions (n 300), and the mean over all 1,800 questions. Rows:
+                 oracle span (Aug-11 semantics, nominal rate), full audio, single call, voting (fixed 1500-token windows), the printed Triage
+                 row re-run (in-run prior, Stage 1 only, keep .25), Stage 1 only with the universal prior at .25 and at each picked r2, and
+                 the deployed two-stage arm at each pick. The measured-rate oracle and round(TPS*60) voting arms are printed as report-only
+                 rows where they differ.
+    fwd, tokens  per-item means. One-forward arms: audio tokens in the input. Voting: windows and their summed tokens. Deployed two-stage:
+                 K kept, the shortlist mK, S_prefix, S_keep, and the layer-token count L*S_prefix + (NL - L)*S_keep, next to NL*(prompt +
+                 tokens) for one ordinary forward. D:183's "a twentieth to a forty-fifth of the forwards" is recomputed as voting forwards over
+                 our forwards.
+    04:136       "a single forward pass over compressed audio matches per-minute window voting", judged for each deployed pick separately:
+                 paired bootstrap of (arm - voting) over items, 10,000 resamples, numpy default_rng(0) per comparison, over the 1,800 questions
+                 and per duration. 95% CI above 0 = exceeds, containing 0 = matches (the CI is printed so its width is visible), below 0 =
+                 trails. The same judgment is printed for the re-run printed Triage row. "Matches" is a statement about an interval, not proof
+                 of equality, and is worded that way.
+    tab:multineedle  full, the printed Triage row re-run, pooling .25 (mean over np.array_split into K groups), truncation .25 (first K
+                 tokens), Stage 1 only (universal) and the deployed arms at the picks; retention = arm / full per k; the oracle (first needle's
+                 span) is printed as the excluded row.
+    C1           per duration: the label-free picks (and r1/r2, the shortlist's width over the keep); Stage 2 minus Stage 1 at the same r2 (the
+                 two-stage cell minus the Stage-1-only universal cell), per item, mean and paired SE, on each cal split (in-sample: the picks
+                 were made on these clips, without labels) and on the SEL extension at 30 and 45 min (transferred picks, C1's held-out base
+                 articles in new streams); every two-stage cell vs Stage 1 at its r2 (duration x split x pair) tallied with a two-sided sign
+                 test, zeros dropped (C1's own convention); the cells where no shortlist is left (mK = K on a prefix that ran) counted, which
+                 replaces "+.000 in all eight such cases". A keep larger than the position budget (K > room) is a context failure: it is
+                 counted apart, and never as a clamp or a no-shortlist case. One reading of C1's printed label rule (r2 = smallest r2 whose best two-stage cell is within .05 of full
+                 audio on the cal split, r1 = best there, tightest on ties; scored on the held-out split) is printed as report only.
+    SECONDARY    every table again on the base-disjoint subset (no answer-bearing article among the universal prior's RACE fit articles,
+                 section 7); PRIMARY stays the printed item sets.
+    Every number is printed next to the printed value it would replace. Either outcome is printed.
+
+5. DEVIATIONS (from the printed harness, from the deployed code, and why)
+ 5.1 Stage 2 is computed from an sdpa prefix that stops at layer L = 2 (run_prefix) with hand-rolled attention rows for EVERY prompt row
+     after the audio, replicating eager_attention_forward's op order (bf16 scores, fp32 softmax cast to bf16, bf16 head sum, then float),
+     then msweep_ablation's PREC fusion (pr imported unchanged) and ECV.replay_from_L. msweep_ablation.capture itself cannot run here: it
+     holds output_attentions for all 36 layers (hundreds of GB at a 20k-30k shortlist) and runs eager. Self-test A (eager on both sides, one
+     60-s input, 1500 tokens, shortlist .5 N) is FATAL unless the fused score's rank correlation is >= .9999 and top-K overlap >= .99 at K =
+     .10/.25/.45 N. Self-test B (report only) compares the sdpa prefix this run uses against the eager capture.
+ 5.2 Stage 2 reads every prompt row after the audio (deployed, 04-triage.tex:25), where the printed C1 runs read the last 8 rows.
+ 5.3 Stage 1 of the deployed arm is the frozen universal prior (sha1 cb521736..., checked); the printed Triage rows used a prior fit inside
+     the run. That row is re-run as printed (in-run prior, Stage 1 only, keep .25) as the bridge between the printed and deployed numbers.
+ 5.4 The in-run prior is fit ONCE, in the selftest, with the harness recipe (first 300 s of items[:40], encode, g_of(e[:1500]), z-score,
+     ridge_fit, eager), saved with its sha1 and checked by every later mode; fewer than 40 fitted clips is fatal. The harness refit it in every
+     process.
+ 5.5 Old selection: the oracle span uses the nominal 25 tokens/s and voting a fixed 1500-token window (the Aug-11 harness, section 2); the
+     measured-rate variants are recorded as oracle_alt / vote_alt (report only). SEL items and multi use the measured rate, as their harnesses.
+ 5.6 A shortlist wider than the position budget is clamped to room = MAXPOS - max(prompt_len over the stream's questions) - 8, as the
+     printed needle harness does (563a9d2d; the deployed msweep_ablation never runs past the context limit). It binds for r1 .65 past about
+     33 min and for r1 .5 past about 43 min; every record stores mK_unclamped and the clamped flag.
+ 5.7 need_max for the SEL permutation is fixed at 19 = ceil(2700/150) + 1, because every needle_v2 file ran --durations 600,1200,1800,2700 in
+     one process; the permutation is therefore of 178 = 197 - 19.
+ 5.8 Old-selection streams can contain the answer-bearing article again as a filler (no de-duplication in the harness). They are kept, as
+     printed, and flagged per item ('dup'); the plan's dup counts are in overlap.json.
+ 5.9 Failures are loud: a CUDA OOM or any exception exits non-zero (the harness's try/except continued silently); a context overflow is a
+     recorded outcome, decided from the token count before any forward, as in the harness. Every mode checks its item count at the end.
+ 5.10 The prompt and CAND are the needle harness's ('Answer with the letter only.', last token of ' A'..' D'), not msweep_mcq's, so the
+     printed rows stay comparable. The deployed MCQ calibration elsewhere uses msweep_mcq's prompt.
+ 5.11 Additions that do not change any output: the switch to sdpa is verified on every module config (fatal if any module keeps eager); each
+     item records its peak allocated memory; every GPU phase runs under memcap_run.py at NEED_GB/80 of its gate claim (an OOM under the cap
+     fails loudly; the run resumes at a higher claim).
+ 5.12 Multi needles: k = 1 is scored in the multi mode itself. Its 100 streams are the long mode's 20-min .5-position streams (same
+     selection, same placement), scored again with the multi arms, as the printed mn1 file scored them with the Aug-13 harness.
+
+6. WHAT RUNS (one A100 80GB; Qwen2.5-Omni-3B, transformers 4.57.0; code under q21/needle/code)
+    selftest  eager: in-run prior fit (40 clips, the longest 226.1 s), self-tests A and B. 1 record.
+    cal       sdpa: 600 and 1200 s x offsets 0 and 100 x 30 clips = 120 records: full audio, 7 Stage-1-only cells, 28 two-stage cells.
+    pick      CPU: needle_pick.py -> picks.json (the 1200-s picks transfer).
+    long      sdpa: 6 durations x 3 positions x 100 (old selection) + SEL extension 2 durations x 30 = 1,860 records.
+    multi     sdpa: k 1/2/3/4/8 x 100 at 1200 s = 500 records.
+    agg       CPU: needle_agg.py -> agg.json, agg.txt; meta_end.json records any drift of code, run.sh or this file.
+    Seeds: SEL = numpy default_rng(12345) (harness); bootstrap default_rng(0) per comparison; forwards deterministic, no sampling.
+    Resources: gate claims NEED_GB 56 for the selftest (about 10 min; the eager audio tower on the 226.1-s fit clip, the clip on which
+    racemech's eager tower asked for 9.52 GiB with 40.17 GiB in use, racemech R8), then NEED_GB 32 for everything else (about 8-10 GPU-h;
+    sdpa throughout; the largest single tensor is the full-audio forward's bf16 logits over ~30k-32k positions, 8.5-9.2 GiB). memcap =
+    NEED_GB/80. NOT a timing run: every reported number is an accuracy or a token / forward count, so the GPU may be shared through
+    s7gate_q21.sh; the per-item seconds are recorded but not reported.
+    Backups: after each phase a manifest (BACKUP_<phase>.md5) and a mirror on a second host, md5-checked there; the local pull is at
+    agg only (author rule 16:32 CDT).
+
+7. CAVEATS (reported with the results)
+    - Article overlap across modes: every mode draws from the same 197-article pool, so the cal clips, the tab:longaudio streams and the
+      multi streams share articles (as in the printed runs). The picks are made on the cal clips; tab:longaudio and multi are then the
+      evaluation, but not on disjoint articles. The SEL extension shares its answer-bearing articles with cal split 100 (different streams,
+      different durations). Counts are in overlap.json.
+    - The universal prior was fit on standard_split RACE clips (FIT_N race 100: the first 100 questions in json order whose article is among
+      the first 100 sorted article paths). Streams whose answer-bearing article, or filler articles, are among those fit articles are
+      counted per item; the base-disjoint subset is the SECONDARY analysis. The in-run prior's items[:40] are disjoint from the pool (checked).
+    - Both cal splits are consumed by the pick, so there is no untouched held-out split at 10 and 20 min; C1's held-out numbers at those
+      durations are in-sample by construction and are labelled so.
+    - Past 21.8 min the operating point is a transfer (section 3), not a calibration.
+    - One model (Qwen2.5-Omni-3B), one context budget, concatenated RACE articles rather than naturally long audio (as the paper says).
+
+8. NOT RE-RUN (and why)
+    D:185's five-position figure (-.068): the tables use three positions; the two extra positions are not re-run. D:215-220's 80-min
+    figures (112,059 tokens; 87 minutes at 4x): outside the brief's tables; their Triage row is also Stage 1 only with the in-run prior.
+    C1's "+.000 in all eight such cases": the printed grid's r1 = r2 cells, which this grid does not contain (r2 < r1); the no-shortlist
+    count of section 4 replaces it.
+
+9. FINDINGS WHILE STAGING (not results)
+    - C1:57 says "the calibration of Sec. deployment", but C1:59's rule reads labels (accuracy within .05 of a reference): it is not the
+      label-free rule of 04-triage.tex:25 / C2-calibration.tex:3.
+    - The printed Triage rows of tab:longaudio and tab:multineedle are Stage 1 only, with a prior fit inside the run, not the deployed
+      two-stage Triage.
+    - The Aug-11 harness that wrote tab:longaudio is not on disk; its two properties are inferred from the printed fingerprints (section 2).
+    - code/longaudio_qa.py:109's comment "217 = 7*31" does not describe this data: the modulus at 30 min is 197 - 13 = 184.
+    - The needle harness's prompt and CAND differ from msweep_mcq's (5.10).
+    - CPU smoke, 2026-09-23 18:1x CDT (before any GPU result): pass 1 (maxpos 800) never reached the context-overflow or shortlist-clamp
+      paths, because 8-s articles give streams of at most 600 tokens, although the smoke's docstring said it did. Reading the clamp code
+      for a fix showed that needle_agg.py counted a context failure (K > room, where the clamp also returns mK = K) as a clamp and as a
+      'no shortlist' case. needle_agg.py now counts clamps, no-shortlist cases and the shortlist width over the prefixes that ran, and
+      prints the context failures apart (tab:longaudio cost lines and the SEL-extension lines of C1). The smoke gained a clamp pass
+      (maxpos 380, hand-set picks .85/.45 and .85/.55) and clamp_check, which asserts the width, clamp and context arithmetic record by
+      record on both passes and that agg's tallies equal the records. needle_q21.py is unchanged. The smoke then passed on host B
+      (16:15:59-16:25:46 PDT, "[clamp_check] PASS", "[smoke] ALL OK").
+    - 2026-09-23, launcher only, before any launch: run.sh's per-phase mirror moved from host A to host B, because host A was to
+      go offline inside this run's likely window. No computed value, phase or argument changes.
+
+10. DEVIATIONS FOUND LATER (time, reason, before the affected result is looked at)
+    (none)

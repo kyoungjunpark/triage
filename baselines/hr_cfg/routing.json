@@ -1,0 +1,10 @@
+{
+  "signal": "standard deviation of entropy-normalized per-head selectivity",
+  "centers": {
+    "semantic": 0.03,
+    "uniform": 0.036,
+    "acoustic": 0.042
+  },
+  "sigma": 0.006,
+  "calibration": "AudioMarathon held-out development samples"
+}

@@ -1,0 +1,885 @@
+{
+  "bench": "F_fl30",
+  "R1_GRID": [
+    1.0,
+    0.95,
+    0.9,
+    0.85,
+    0.8,
+    0.7
+  ],
+  "R2_GRID": [
+    0.95,
+    0.9,
+    0.85,
+    0.8,
+    0.75,
+    0.7,
+    0.65,
+    0.5
+  ],
+  "cal": {
+    "full_wer": 0.046193071378749125,
+    "n": 25,
+    "hyps": [
+      {
+        "ref": "oliver sacks in his paper the president's speech indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately",
+        "full_hyp": "Oliver Sacks, in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+        "cells": {
+          "1.0,0.95": "Oliver Sacks, in his paper, \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.9": "Oliver Sacks, in his paper, \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.85": "Oliver Sacks, in his paper, \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.8": "Oliver Sacks, in his paper, \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.75": "Oliver Sacks, in his paper \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.7": "Oliver Sacks, in his paper, \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.65": "Oliver Sacks, in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.5": "Oliver Sacks, in his paper \"The President's Speech,\" indicated how people who are unable to understand speech because of brain damage are nevertheless to assess sincerity accurately."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "goats seem to have been first domesticated roughly 10,000 years ago in the zagros mountains of iran",
+        "full_hyp": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+        "cells": {
+          "1.0,0.95": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.9": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.85": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.8": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.75": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.7": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.65": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran.",
+          "1.0,0.5": "Goats seem to have been first domesticated roughly ten thousand years ago in the Zagros Mountains of Iran."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans",
+        "full_hyp": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect any travel plans.",
+        "cells": {
+          "1.0,0.95": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect any travel plans.",
+          "1.0,0.9": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect any travel plans.",
+          "1.0,0.85": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect any travel plans.",
+          "1.0,0.8": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect any travel plans.",
+          "1.0,0.75": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect travel plans.",
+          "1.0,0.7": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area, as it may affect travel plans.",
+          "1.0,0.65": "Travelers are strongly advised to be aware of any risk of severe weather affecting the area, as it may affect travel plans.",
+          "1.0,0.5": "Travellers are strongly advised to be aware of any risk of severe weather affecting the area, as may affect plans."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "during this period of european history the catholic church which had become rich and powerful came under scrutiny",
+        "full_hyp": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+        "cells": {
+          "1.0,0.95": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.9": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.85": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.8": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.75": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.7": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.65": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.5": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "as knowledge of greek declined the west found itself cut off from its greek philosophical and scientific roots",
+        "full_hyp": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+        "cells": {
+          "1.0,0.95": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.9": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.85": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.8": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.75": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.7": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.65": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.5": "As knowledge of Greek declined, the West found itself cut off from its philosophical and scientific roots."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "last week meti announced that apple had informed it of 34 additional overheating incidents which the company called non-serious",
+        "full_hyp": "Last week, M M E D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+        "cells": {
+          "1.0,0.95": "Last week, M M E D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.9": "Last week, M M E D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.85": "Last week, M M E D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.8": "Last week, Mehdi announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.75": "Last week, M M E D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.7": "Last week, M M E D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.65": "Last week, M E D D I announced that Apple had informed it of thirty four additional overheating incidents, which the company called non serious.",
+          "1.0,0.5": "Last week, M E D I announced that Apple had informed it of thirty additional overheating incidents, which the company called."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "vatican city's population is around 800 it is the smallest independent country in the world and the country with the lowest population",
+        "full_hyp": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+        "cells": {
+          "1.0,0.95": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.9": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.85": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.8": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.75": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.7": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.65": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population.",
+          "1.0,0.5": "Vatican City population is around eight hundred. It is the smallest independent country in the world and the population."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "mrs kirchner announced her intention to run for president at the argentine theatre the same location she used to start her 2005 campaign for the senate as member of the buenos aires province delegation",
+        "full_hyp": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, same location she used to start her two thousand five campaign for the Senate as member of the Buenos Aires Province delegation.",
+        "cells": {
+          "1.0,0.95": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, same location she used to start her two thousand five campaign for the Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.9": "Mrs. Kirchner announced her intention to run for president at the Argentine Theatre, same location she used to start her two thousand five campaign for the Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.85": "Mrs. Kirchner announced her intention to run for president at the Argentine Theatre, same location she used to start her two thousand five campaign for the Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.8": "Mrs. Kirchner announced her intention to run for president at the Argentine Theatre, same location she used to start her two thousand five campaign for the Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.75": "Mrs. Kirchner announced her intention to run for president at the Argentine Theatre, same location she used to start her two thousand five campaign for the Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.7": "Mrs. Kirchner announced her intention to run for president at the Argentine Theatre, same location she used to start her two thousand five campaign for Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.65": "Mrs. Kirchner announced her intention to run for president at the Argentine Theatre, same location she used to start her two thousand five campaign for Senate as member of the Buenos Aires Province delegation.",
+          "1.0,0.5": "Mrs. Kirchner announced her intention to run for president at the Argentine same location she used to start her two thousand five campaign for Senate member of the Buenos Aires Province."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the hot chocolate is up to belgian standards fruit juices are pricey but excellent",
+        "full_hyp": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+        "cells": {
+          "1.0,0.95": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.9": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.85": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.8": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.75": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.7": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.65": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.5": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the harbor was the site of an infamous naval standoff in 1889 when seven ships from germany the us and britain refused to leave the harbor",
+        "full_hyp": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+        "cells": {
+          "1.0,0.95": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.9": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.85": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.8": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.75": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.7": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave.",
+          "1.0,0.65": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships from Germany, the US, and Britain refused to leave.",
+          "1.0,0.5": "The harbor was the site of an infamous naval standoff in eighteen eighty nine when seven ships Germany, the U S, and Britain to leave the harbor."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "built by the egyptians in the third century bce the great pyramid is one of many large pyramid structures built to honor dead pharaoh",
+        "full_hyp": "Built by the Egyptians in the third century B.C.E., the Great Pyramid is one of many large pyramid structures built to honor dead pharaohs.",
+        "cells": {
+          "1.0,0.95": "Built by the Egyptians in the third century B.C.E., the Great Pyramid is one of many large pyramid structures built to honor dead pharaoh.",
+          "1.0,0.9": "Built by the Egyptians in the third century B.C.E., the Great Pyramid is one of many large pyramid structures built to honor dead pharaohs.",
+          "1.0,0.85": "Built by the Egyptians in the third century B. C. E., the Great Pyramid is one of many large pyramid structures built to honor dead pharaohs.",
+          "1.0,0.8": "Built by the Egyptians in the third century B. C. E., the Great Pyramid is one of many large pyramid structures built to honor dead pharaohs.",
+          "1.0,0.75": "Built by the Egyptians in the third century B. C. E., the Great Pyramid is one of many large pyramid structures built to honor dead pharaohs.",
+          "1.0,0.7": "Built by the Egyptians in the third century B. C. E., the Great Pyramid is one of many large pyramid structures built to honor pharaoh.",
+          "1.0,0.65": "Built by the Egyptians in the third century B. C. E., the Great Pyramid is one of many large pyramid structures built to honor pharaoh.",
+          "1.0,0.5": "Built by the Egyptians in the third century B.C.E., the Great Pyramid is one of many pyramid structures built to honor pharaohs."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "a civilization is a singular culture shared by a significant large group of people who live and work co-operatively a society",
+        "full_hyp": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+        "cells": {
+          "1.0,0.95": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+          "1.0,0.9": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+          "1.0,0.85": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+          "1.0,0.8": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+          "1.0,0.75": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+          "1.0,0.7": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively, a society.",
+          "1.0,0.65": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively.",
+          "1.0,0.5": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "to the north and within easy reach is the romantic and fascinating town of sintra and which was made famous to foreigners after a glowing account of its splendours recorded by lord byron",
+        "full_hyp": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+        "cells": {
+          "1.0,0.95": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.9": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.85": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.8": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.75": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.7": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.65": "To the north and within easy reach is the romantic and fascinating town of Cintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.5": "To the north and within easy reach is the romantic and fascinating town of Sintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "lion prides act much like packs of wolves or dogs animals surprisingly similar to lions but not other big cats in behavior and also very deadly to their prey",
+        "full_hyp": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions but not other big cats in behavior, and also very deadly to their prey.",
+        "cells": {
+          "1.0,0.95": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions but not other big cats in behavior, and also very deadly to their prey.",
+          "1.0,0.9": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions but not other big cats in behavior, and also very deadly to their prey.",
+          "1.0,0.85": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions, but not other big cats in behavior, and also deadly to their prey.",
+          "1.0,0.8": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions but not other big cats in behavior, and also deadly to their prey.",
+          "1.0,0.75": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions but not other big cats in behavior, and also deadly to their prey.",
+          "1.0,0.7": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar lions but not other big cats behavior, and also deadly to their prey.",
+          "1.0,0.65": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to but not other big cats behavior, and are deadly to their prey.",
+          "1.0,0.5": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to but not big cats in behavior and sociality."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "scientists hope to understand how planets form especially how the earth formed since comets collided with the earth long ago",
+        "full_hyp": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+        "cells": {
+          "1.0,0.95": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.9": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.85": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.8": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.75": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.7": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.65": "Scientists hope to understand how planets form, especially how the Earth formed since comets collided with the Earth long ago.",
+          "1.0,0.5": "Scientists hope to understand how planets form, especially how the Earth formed when comets collided with the Earth long ago."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions",
+        "full_hyp": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+        "cells": {
+          "1.0,0.95": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.9": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.85": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.8": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.75": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.7": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.65": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.5": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheres."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "if you have watched the movie national treasure you may think a treasure map was written on the back of the declaration of independence",
+        "full_hyp": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+        "cells": {
+          "1.0,0.95": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.9": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.85": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.8": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.75": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.7": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.65": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration of Independence.",
+          "1.0,0.5": "If you have watched the movie National Treasure, you may think a treasure map was written on the back of the Declaration."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+        "full_hyp": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles, into the Bangladeshi and Indian hinterland from the coast.",
+        "cells": {
+          "1.0,0.95": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.9": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.85": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.8": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.75": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.7": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.65": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.5": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi Indian land coast."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "generally speaking two behaviors can emerge as managers begin to lead their former peers. one end of the spectrum is trying to remain  one of the guys\u201d or gals",
+        "full_hyp": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+        "cells": {
+          "1.0,0.95": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.9": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.85": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.8": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.75": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.7": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.65": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.5": "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is to remain one of the or gals."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "hydrogen ions are protons that had their electrons stripped off them since hydrogen atoms consist of one proton and one electron",
+        "full_hyp": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+        "cells": {
+          "1.0,0.95": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.9": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.85": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.8": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.75": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.7": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.65": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.5": "Hydrogen ions are protons that had their electrons stripped off them, since hydrogen atoms consist of one proton and one electron."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+        "full_hyp": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+        "cells": {
+          "1.0,0.95": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.9": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.85": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.8": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.75": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers, fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.7": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.65": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland coast.",
+          "1.0,0.5": "The Sundarbans are the largest littoral mangrove belt in the world, stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland from the coast."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "throughout 1960s brzezinski worked for john f kennedy as his advisor and then the lyndon b johnson administration",
+        "full_hyp": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+        "cells": {
+          "1.0,0.95": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.9": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.85": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.8": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.75": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.7": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.65": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration.",
+          "1.0,0.5": "Throughout nineteen sixties, Brzezinski worked for John F Kennedy as his advisor and then the Lyndon B Johnson administration."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same-sex marriage",
+        "full_hyp": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+        "cells": {
+          "1.0,0.95": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.9": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+          "1.0,0.85": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+          "1.0,0.8": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+          "1.0,0.75": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+          "1.0,0.7": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+          "1.0,0.65": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex.",
+          "1.0,0.5": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the ruling party south west africa people's organisation swapo also retained a majority in the parliamentary elections",
+        "full_hyp": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+        "cells": {
+          "1.0,0.95": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.9": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.85": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.8": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.75": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.7": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.65": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections.",
+          "1.0,0.5": "The ruling party, Southwest Africa People's Organization, also retained a majority in the parliamentary elections."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "nothing can be seen other than the clear beautiful sky above and the many surrounding mountains very little of this world can be seen or heard from inside the cave",
+        "full_hyp": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+        "cells": {
+          "1.0,0.95": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.9": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.85": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.8": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.75": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.7": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.65": "Nothing can be seen other than the clear, beautiful sky above and the many surrounding mountains. Very little of this can be seen or heard from inside the cave.",
+          "1.0,0.5": "Nothing can be seen other than the clear, beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from the cave."
+        },
+        "lang": "en_us"
+      }
+    ],
+    "sc": {
+      "1.0,0.95": 0.0017574692442882249,
+      "1.0,0.9": 0.0,
+      "1.0,0.85": 0.0017574692442882249,
+      "1.0,0.8": 0.01054481546572935,
+      "1.0,0.75": 0.0035149384885764497,
+      "1.0,0.7": 0.015817223198594025,
+      "1.0,0.65": 0.033391915641476276,
+      "1.0,0.5": 0.0773286467486819,
+      "0.95,0.95": 0.0,
+      "0.95,0.9": 0.0017574692442882249,
+      "0.95,0.65": 0.03690685413005272,
+      "0.95,0.5": 0.07557117750439367,
+      "0.9,0.9": 0.007029876977152899,
+      "0.9,0.65": 0.0351493848857645,
+      "0.9,0.5": 0.0773286467486819,
+      "0.85,0.65": 0.03163444639718805,
+      "0.85,0.5": 0.10017574692442882,
+      "0.8,0.65": 0.029876977152899824,
+      "0.8,0.5": 0.0984182776801406,
+      "0.7,0.65": 0.03163444639718805,
+      "0.7,0.5": 0.09490333919156414
+    },
+    "gold": {
+      "1.0,0.95": 0.043706293706293704,
+      "1.0,0.9": 0.045454545454545456,
+      "1.0,0.85": 0.0472027972027972,
+      "1.0,0.8": 0.04020979020979021,
+      "1.0,0.75": 0.04895104895104895,
+      "1.0,0.7": 0.057692307692307696,
+      "1.0,0.65": 0.07167832167832168,
+      "1.0,0.5": 0.11363636363636363,
+      "0.95,0.95": 0.045454545454545456,
+      "0.95,0.9": 0.043706293706293704,
+      "0.95,0.65": 0.07517482517482517,
+      "0.95,0.5": 0.11538461538461539,
+      "0.9,0.9": 0.04020979020979021,
+      "0.9,0.65": 0.07342657342657342,
+      "0.9,0.5": 0.11363636363636363,
+      "0.85,0.65": 0.07342657342657342,
+      "0.85,0.5": 0.12412587412587413,
+      "0.8,0.65": 0.06818181818181818,
+      "0.8,0.5": 0.12237762237762238,
+      "0.7,0.65": 0.06993006993006994,
+      "0.7,0.5": 0.12062937062937062
+    }
+  },
+  "test": {
+    "full_wer": 0.03430943823228729,
+    "n": 25,
+    "hyps": [
+      {
+        "ref": "first most riders wear riding boots with a heel and a smooth quite narrow sole",
+        "full_hyp": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+        "cells": {
+          "1.0,0.95": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.9": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.85": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.8": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.75": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.7": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.65": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.5": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "since 1966 the sundarbans have been a wildlife sanctuary and it is estimated that there are now 400 royal bengal tigers and about 30,000 spotted deer in the area",
+        "full_hyp": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and is estimated there are now four hundred royal Bengal tigers, and about thirty thousand spotted deer in the area.",
+        "cells": {
+          "1.0,0.95": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and it is estimated there are now four hundred royal Bengal tigers and about thirty thousand spotted deer in the area.",
+          "1.0,0.9": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and is estimated there are now four hundred royal Bengal tigers and about thirty thousand spotted deer in the area.",
+          "1.0,0.85": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and it is estimated there are now four hundred royal Bengal tigers and about thirty thousand spotted deer in the area.",
+          "1.0,0.8": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and it is estimated there are now four hundred royal Bengal tigers and about thirty thousand spotted deer in the area.",
+          "1.0,0.75": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and is estimated there are now four hundred royal Bengal tigers and about thirty thousand spotted deer in the area.",
+          "1.0,0.7": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and it is estimated there are now four hundred royal Bengal tigers and about thirty spotted deer in the area.",
+          "1.0,0.65": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and it is estimated there are now four hundred royal Bengal tigers and about thirty thousand deer in the area.",
+          "1.0,0.5": "Since nineteen sixty six, the Sundarbans have been a wildlife sanctuary, and it is estimated there are now four royal Bengal tigers and about thirty spotted deer."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the plitvice lakes national park is heavily forested mainly with beech spruce and fir trees and features a mixture of alpine and mediterranean vegetation",
+        "full_hyp": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and Mediterranean vegetation.",
+        "cells": {
+          "1.0,0.95": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.9": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.85": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.8": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.75": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.7": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce, and fir trees, and features a mixture of alpine and mediterranean vegetation.",
+          "1.0,0.65": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce and fir trees, and features a mixture of alpine Mediterranean vegetation.",
+          "1.0,0.5": "The Plitvice Lakes National Park is heavily forested, mainly with beech, spruce and fir trees, and features a mixture of alpine and Mediterranean vegetation."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "also after the revolution occupations were open to all male applicants allowing the most ambitious and successful to succeed",
+        "full_hyp": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+        "cells": {
+          "1.0,0.95": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.9": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.85": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.8": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious to succeed.",
+          "1.0,0.75": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious to succeed.",
+          "1.0,0.7": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious to succeed.",
+          "1.0,0.65": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious to succeed.",
+          "1.0,0.5": "Also, after the revolution, occupations were open to all male applicants, allowing the most ambitious to succeed."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "these couples may choose to make an adoption plan for their baby",
+        "full_hyp": "These couples may choose to make an adoption plan for their baby.",
+        "cells": {
+          "1.0,0.95": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.9": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.85": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.8": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.75": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.7": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.65": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.5": "These couples may choose to make an adoption plan for their baby."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "similarly by having a schengen visa you do not need to apply for visas to each of the schengen member countries separately hence saving time money and paperwork",
+        "full_hyp": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+        "cells": {
+          "1.0,0.95": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.9": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.85": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.8": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.75": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.7": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.65": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money, and paperwork.",
+          "1.0,0.5": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member separately, hence saving time, money and paperwork."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "everything in the universe is made of matter all matter is made of tiny particles called atoms",
+        "full_hyp": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+        "cells": {
+          "1.0,0.95": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.9": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.85": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.8": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.75": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.7": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.65": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.5": "Everything in the universe is made of matter. All matter is made of tiny particles called."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the moisture on your hands will react with the outer layers which will feel funny and form a sort of shell",
+        "full_hyp": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+        "cells": {
+          "1.0,0.95": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.9": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.85": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.8": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.75": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.7": "The moisture on your hands will react with the outer layers, which will funny and form a sort of shell.",
+          "1.0,0.65": "The moisture on your hands will react with the outer layers, which will funny and form a sort of shell.",
+          "1.0,0.5": "The moisture on your hands will react with the outer layers, which will funny and form a sort of shell."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "only mutations in germ-line cells can be passed on to children while mutations elsewhere can cause cell-death or cancer",
+        "full_hyp": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+        "cells": {
+          "1.0,0.95": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.9": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.85": "Only mutations in germ-line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.8": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.75": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.7": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.65": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.5": "Only mutations in germ line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the governor's office said nineteen of the injured were police officers",
+        "full_hyp": "The governor's office said nineteen of the injured were police officers.",
+        "cells": {
+          "1.0,0.95": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.9": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.85": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.8": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.75": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.7": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.65": "The governor's office said nineteen of the injured were police officers.",
+          "1.0,0.5": "The governor's office said nineteen of the injured were police officers."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "in its early days the show was featured solely at the long-running internet radio site toginet radio a site focused on talk radio",
+        "full_hyp": "In its early days, the show was featured solely at the long running internet radio site, TokyNet Radio, a site focused on talk radio.",
+        "cells": {
+          "1.0,0.95": "In its early days, the show was featured solely at the long running internet radio site, TokyNet Radio, a site focused on talk radio.",
+          "1.0,0.9": "In its early days, the show was featured solely at the long running internet radio site, TokyNet Radio, a site focused on talk radio.",
+          "1.0,0.85": "In its early days, the show was featured solely at the long running internet radio site, TokyNet Radio, a site focused on talk radio.",
+          "1.0,0.8": "In its early days, the show was featured solely at the long running internet radio site, Tokyone.net Radio, a site focused on audio.",
+          "1.0,0.75": "In its early days, the show was featured solely at the long running internet radio site, TokyNet Radio, a site focused on audio.",
+          "1.0,0.7": "In its early days, the show was featured solely at the long running internet radio site, Tokyoneuro, a site focused on audio.",
+          "1.0,0.65": "In its early days, the show was featured solely at the long running internet radio site, Tokyopop Radio, a site focused on audio.",
+          "1.0,0.5": "In its early days, the show was featured solely at the long running internet site Toky Radio, a site on audio."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the giza plateau or giza necropolis in the egyptian valley of the dead contains several pyramids of which the great pyramid is the largest several small tombs several temples and the great sphinx",
+        "full_hyp": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+        "cells": {
+          "1.0,0.95": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.9": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.85": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.8": "The Giza Plateau, or Giza Necropolis, in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.75": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.7": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.65": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest, several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.5": "The Giza Plateau, or Giza Necropolis, in the Egyptian Valley of the Dead contains several pyramids, of which the Great is the largest, several temples, and the Great Sphinx."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "usa gymnastics and the usoc have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe positive and empowered environment",
+        "full_hyp": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive and empowered environment.",
+        "cells": {
+          "1.0,0.95": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive and empowered environment.",
+          "1.0,0.9": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.85": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive and empowered environment.",
+          "1.0,0.8": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.75": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.7": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.65": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others are safe as possible for athletes to follow their dreams in a safe, positive environment.",
+          "1.0,0.5": "USA Gymnastics and the U S O C have the same goal, making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a positive and empowered environment."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "ms is a disease that affects the central nervous system which is made up of the brain the spinal cord and the optic nerve",
+        "full_hyp": "M S is the disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic nerve.",
+        "cells": {
+          "1.0,0.95": "MS is the disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic nerve.",
+          "1.0,0.9": "M S is the disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic nerve.",
+          "1.0,0.85": "MS is the disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic nerve.",
+          "1.0,0.8": "MS is the disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic.",
+          "1.0,0.75": "MS is the disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic.",
+          "1.0,0.7": "MS is a disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic.",
+          "1.0,0.65": "MS is a disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the optic.",
+          "1.0,0.5": "MS is a disease that affects the central nervous system, which is made up of the brain, the spinal cord, and the nerves."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "sharing a field trip virtually is also a great way to reflect a on a trip and share experiences with future classes",
+        "full_hyp": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+        "cells": {
+          "1.0,0.95": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.9": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.85": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.8": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.75": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.7": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.65": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with classes.",
+          "1.0,0.5": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with your class."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "everyone participates in society and uses transportation systems almost everyone complains about transportation systems",
+        "full_hyp": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+        "cells": {
+          "1.0,0.95": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.9": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.85": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.8": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.75": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.7": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.65": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.5": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "muhammad was deeply interested in matters beyond this mundane life. he used to frequent a cave that became known as  hira\u2018\u201d on the mountain of  noor\u201d light for contemplation",
+        "full_hyp": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+        "cells": {
+          "1.0,0.95": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+          "1.0,0.9": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+          "1.0,0.85": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+          "1.0,0.8": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+          "1.0,0.75": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+          "1.0,0.7": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nur, light, for contemplation.",
+          "1.0,0.65": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Noor, light, for contemplation.",
+          "1.0,0.5": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known here on the mountain of Hira for."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "on some routes the larger companies have their own planes but for other routes and smaller firms there was a problem",
+        "full_hyp": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+        "cells": {
+          "1.0,0.95": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.9": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.85": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.8": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.75": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.7": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.65": "On some routes, the larger companies had their own planes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.5": "On some routes, the larger companies had their own planes, but for other, smaller firms, there was."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the parade of buildings that make the hong kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of victoria harbour",
+        "full_hyp": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+        "cells": {
+          "1.0,0.95": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.9": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.85": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.8": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.75": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.7": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.65": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbor.",
+          "1.0,0.5": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is apparent by the presence of the waters of Victoria Harbour."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the aspect ratio of this format dividing by twelve to obtain the simplest whole-number ratio is therefore said to be 3:2",
+        "full_hyp": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+        "cells": {
+          "1.0,0.95": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.9": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.85": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.8": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.75": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.7": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.65": "The aspect ratio of this format, dividing by twelve to obtain the simplest whole number ratio, is therefore said to be three to two.",
+          "1.0,0.5": "The aspect ratio of this format, dividing by twelve to obtain the simplest ratio, is therefore said to be three to two."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the age where the events took place is commonly referred as the high middle ages the period of european history in the 11th 12th and 13th centuries ad 1000\u20131300",
+        "full_hyp": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., a hundred or one thousand to thirteen hundred.",
+        "cells": {
+          "1.0,0.95": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., a hundred or one thousand to thirteen hundred.",
+          "1.0,0.9": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., a hundred or one thousand to thirteen hundred.",
+          "1.0,0.85": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., one hundred or one thousand three hundred.",
+          "1.0,0.8": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., a hundred or one thousand to one hundred.",
+          "1.0,0.75": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., a hundred or one thousand three hundred.",
+          "1.0,0.7": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., a hundred or one thousand to one hundred.",
+          "1.0,0.65": "The age where the events took place is commonly referred as the high Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., one hundred or one thousand to one hundred.",
+          "1.0,0.5": "The age where the events took place is commonly referred as the High Middle Ages, the period of European history in the eleventh, twelfth, and thirteenth centuries A.D., or one thousand to one thousand three hundred."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "it states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally see example",
+        "full_hyp": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally. See example.",
+        "cells": {
+          "1.0,0.95": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally. See example.",
+          "1.0,0.9": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally. See example.",
+          "1.0,0.85": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally. See example.",
+          "1.0,0.8": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally. See example.",
+          "1.0,0.75": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally. See example.",
+          "1.0,0.7": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally.",
+          "1.0,0.65": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally.",
+          "1.0,0.5": "It states that the most effective place for the main subject is the intersection dividing the image into vertically and horizontally."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same-sex marriage",
+        "full_hyp": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+        "cells": {
+          "1.0,0.95": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.9": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.85": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.8": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.75": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.7": "Cuomo, fifty-three, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage.",
+          "1.0,0.65": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same sex marriage.",
+          "1.0,0.5": "Cuomo, fifty three, began his governorship earlier this year and signed a bill last month legalizing same marriage."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "it may also be beneficial for one to buy a wild card which provides entry to either selections of parks in south africa or all of the south african national parks",
+        "full_hyp": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+        "cells": {
+          "1.0,0.95": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.9": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.85": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.8": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.75": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.7": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African parks.",
+          "1.0,0.65": "It may also be beneficial for one to buy a wildcard, which provides entry to either selections of parks in South Africa or all of the South African parks.",
+          "1.0,0.5": "It may also be beneficial for one to buy a wildcard, which provides entry to either selected parks in South Africa or all the South African parks."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the same month saw another airliner overrun a runway at mashhad and strike a wall killing seventeen",
+        "full_hyp": "The same month saw another airliner overrun a runway at Mashhad and strike a wall, killing seventeen.",
+        "cells": {
+          "1.0,0.95": "The same month saw another airliner overrun a runway at M'saken and strike a wall, killing seventeen.",
+          "1.0,0.9": "The same month saw another airliner overrun a runway at Mashhad and strike a wall, killing seventeen.",
+          "1.0,0.85": "The same month saw another airliner overrun a runway at M'saken and strike a wall, killing seventeen.",
+          "1.0,0.8": "The same month saw another airliner overrun a runway at M'saken and strike a wall, killing seventeen.",
+          "1.0,0.75": "The same month saw another airliner overrun a runway at M'saken and strike a wall, killing seventeen.",
+          "1.0,0.7": "The same month saw another airliner overrun a runway at Mashhad and strike a wall, killing seventeen.",
+          "1.0,0.65": "The same month saw another airliner overrun a runway at Mashhad and strike a wall, killing eighteen.",
+          "1.0,0.5": "The same month saw another airliner overrun at Machang and strike a hill."
+        },
+        "lang": "en_us"
+      }
+    ],
+    "sc": {
+      "1.0,0.95": 0.008635578583765112,
+      "1.0,0.9": 0.0,
+      "1.0,0.85": 0.013816925734024179,
+      "1.0,0.8": 0.022452504317789293,
+      "1.0,0.75": 0.018998272884283247,
+      "1.0,0.7": 0.02936096718480138,
+      "1.0,0.65": 0.039723661485319514,
+      "1.0,0.5": 0.10362694300518134,
+      "0.95,0.95": 0.010362694300518135,
+      "0.95,0.9": 0.0034542314335060447,
+      "0.95,0.65": 0.037996545768566495,
+      "0.95,0.5": 0.09499136442141623,
+      "0.9,0.9": 0.0051813471502590676,
+      "0.9,0.65": 0.046632124352331605,
+      "0.9,0.5": 0.09844559585492228,
+      "0.85,0.65": 0.044905008635578586,
+      "0.85,0.5": 0.09153713298791019,
+      "0.8,0.65": 0.046632124352331605,
+      "0.8,0.5": 0.09153713298791019,
+      "0.7,0.65": 0.0535405872193437,
+      "0.7,0.5": 0.09844559585492228
+    },
+    "gold": {
+      "1.0,0.95": 0.04006968641114982,
+      "1.0,0.9": 0.041811846689895474,
+      "1.0,0.85": 0.036585365853658534,
+      "1.0,0.8": 0.05226480836236934,
+      "1.0,0.75": 0.04878048780487805,
+      "1.0,0.7": 0.05574912891986063,
+      "1.0,0.65": 0.059233449477351915,
+      "1.0,0.5": 0.11846689895470383,
+      "0.95,0.95": 0.0313588850174216,
+      "0.95,0.9": 0.04529616724738676,
+      "0.95,0.65": 0.05749128919860627,
+      "0.95,0.5": 0.10801393728222997,
+      "0.9,0.9": 0.04355400696864112,
+      "0.9,0.65": 0.06097560975609756,
+      "0.9,0.5": 0.11149825783972125,
+      "0.85,0.65": 0.059233449477351915,
+      "0.85,0.5": 0.10452961672473868,
+      "0.8,0.65": 0.06445993031358885,
+      "0.8,0.5": 0.11149825783972125,
+      "0.7,0.65": 0.06445993031358885,
+      "0.7,0.5": 0.11498257839721254
+    }
+  },
+  "prior_target": "audio",
+  "obs_rows": "all",
+  "arch": "qwen3",
+  "cal_offset": 0,
+  "langs": [
+    "en_us"
+  ],
+  "n_train": 40,
+  "n_cal": 25,
+  "n_test": 25
+}

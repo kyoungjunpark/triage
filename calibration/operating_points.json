@@ -1,0 +1,361 @@
+{
+ "qwen2_5": {
+  "mmsu": {
+   "conservative": [
+    0.65,
+    0.25,
+    0.0718,
+    []
+   ],
+   "aggressive": [
+    0.35,
+    0.1,
+    0.153,
+    []
+   ]
+  },
+  "dream": {
+   "conservative": [
+    0.85,
+    0.2,
+    0.0362,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.1,
+    0.1129,
+    []
+   ]
+  },
+  "race": {
+   "conservative": [
+    0.35,
+    0.2,
+    0.0371,
+    []
+   ],
+   "aggressive": [
+    0.35,
+    0.1,
+    0.1503,
+    []
+   ]
+  },
+  "ls_clean": {
+   "conservative": [
+    0.85,
+    0.65,
+    0.0727,
+    []
+   ],
+   "aggressive": [
+    0.8,
+    0.5,
+    0.1416,
+    []
+   ]
+  },
+  "fleurs": {
+   "conservative": [
+    0.95,
+    0.9,
+    0.1546,
+    [
+     "no-candidate:smallest-drop",
+     "over-budget(0.155>0.08)"
+    ]
+   ],
+   "aggressive": [
+    0.95,
+    0.85,
+    0.2039,
+    [
+     "distinct-clause",
+     "over-budget(0.204>0.2)"
+    ]
+   ]
+  },
+  "ted": {
+   "conservative": [
+    0.85,
+    0.8,
+    0.1343,
+    [
+     "no-candidate:smallest-drop",
+     "over-budget(0.134>0.08)"
+    ]
+   ],
+   "aggressive": [
+    0.75,
+    0.6,
+    0.1814,
+    []
+   ]
+  }
+ },
+ "qwen3": {
+  "mmsu": {
+   "conservative": [
+    0.85,
+    0.45,
+    0.0718,
+    []
+   ],
+   "aggressive": [
+    0.35,
+    0.25,
+    0.1944,
+    []
+   ]
+  },
+  "dream": {
+   "conservative": [
+    0.5,
+    0.35,
+    0.067,
+    []
+   ],
+   "aggressive": [
+    0.65,
+    0.2,
+    0.1554,
+    []
+   ]
+  },
+  "race": {
+   "conservative": [
+    0.5,
+    0.45,
+    0.0688,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.35,
+    0.0963,
+    []
+   ]
+  },
+  "ls_clean": {
+   "conservative": [
+    0.9,
+    0.65,
+    0.0517,
+    []
+   ],
+   "aggressive": [
+    0.7,
+    0.5,
+    0.1263,
+    []
+   ]
+  },
+  "fleurs": {
+   "conservative": [
+    0.8,
+    0.65,
+    0.0466,
+    []
+   ],
+   "aggressive": [
+    0.7,
+    0.5,
+    0.0984,
+    []
+   ]
+  },
+  "ted": {
+   "conservative": [
+    0.75,
+    0.6,
+    0.0623,
+    []
+   ],
+   "aggressive": [
+    0.75,
+    0.5,
+    0.1052,
+    []
+   ]
+  }
+ },
+ "voxtral": {
+  "mmsu": {
+   "conservative": [
+    0.85,
+    0.65,
+    0.0872,
+    [
+     "no-candidate:smallest-drop",
+     "over-budget(0.087>0.08)"
+    ]
+   ],
+   "aggressive": [
+    0.35,
+    0.2,
+    0.1913,
+    []
+   ]
+  },
+  "dream": {
+   "conservative": [
+    0.65,
+    0.55,
+    0.0533,
+    []
+   ],
+   "aggressive": [
+    0.65,
+    0.35,
+    0.1477,
+    []
+   ]
+  },
+  "race": {
+   "conservative": [
+    0.85,
+    0.65,
+    0.0731,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.35,
+    0.1695,
+    []
+   ]
+  },
+  "ls_clean": {
+   "conservative": [
+    0.7,
+    0.65,
+    0.0686,
+    []
+   ],
+   "aggressive": [
+    0.8,
+    0.5,
+    0.1753,
+    []
+   ]
+  },
+  "fleurs": {
+   "conservative": [
+    0.7,
+    0.65,
+    0.0472,
+    []
+   ],
+   "aggressive": [
+    0.7,
+    0.4,
+    0.1681,
+    []
+   ]
+  },
+  "ted": {
+   "conservative": [
+    0.95,
+    0.9,
+    0.0923,
+    [
+     "no-candidate:smallest-drop",
+     "over-budget(0.092>0.08)"
+    ]
+   ],
+   "aggressive": [
+    0.85,
+    0.6,
+    0.164,
+    []
+   ]
+  }
+ },
+ "phi4": {
+  "mmsu": {
+   "conservative": [
+    0.35,
+    0.2,
+    0.0767,
+    []
+   ],
+   "aggressive": [
+    0.65,
+    0.1,
+    0.096,
+    []
+   ]
+  },
+  "dream": {
+   "conservative": [
+    0.85,
+    0.55,
+    0.0656,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.35,
+    0.1402,
+    []
+   ]
+  },
+  "race": {
+   "conservative": [
+    0.85,
+    0.55,
+    0.0414,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.25,
+    0.1735,
+    []
+   ]
+  },
+  "ls_clean": {
+   "conservative": [
+    0.7,
+    0.65,
+    0.0426,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.4,
+    0.196,
+    []
+   ]
+  },
+  "fleurs": {
+   "conservative": [
+    0.8,
+    0.65,
+    0.0422,
+    []
+   ],
+   "aggressive": [
+    0.5,
+    0.4,
+    0.1605,
+    []
+   ]
+  },
+  "ted": {
+   "conservative": [
+    0.95,
+    0.9,
+    0.0566,
+    []
+   ],
+   "aggressive": [
+    0.65,
+    0.5,
+    0.1904,
+    []
+   ]
+  }
+ }
+}

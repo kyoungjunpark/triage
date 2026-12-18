@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Triage: Audio Token Attention Is Predictable Before the Language Model Runs"
+license: MIT
+repository-code: "https://github.com/kyoungjunpark/triage"
+authors:
+  - family-names: "Park"
+    given-names: "Kyoungjun"
+  - family-names: "Li"
+    given-names: "Yunzhe"
+  - family-names: "Qiu"
+    given-names: "Lili"
+preferred-citation:
+  type: conference-paper
+  title: "Audio Token Attention Is Predictable Before the Language Model Runs"
+  authors:
+    - family-names: "Park"
+      given-names: "Kyoungjun"
+    - family-names: "Li"
+      given-names: "Yunzhe"
+    - family-names: "Qiu"
+      given-names: "Lili"
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://openreview.net/forum?id=1DvvJkCmz2"

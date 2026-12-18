@@ -1,0 +1,35 @@
+# Tested versions (A100, x86). On GH200 (aarch64) we used torch 2.7.1+cu128 with the same
+# other packages.
+#
+# Do not install openai-whisper. lib/whisper/ provides the English text normaliser used for WER;
+# the real package would replace it and change the WER numbers.
+torch==2.6.0
+transformers==4.57.0
+numpy==2.0.2
+scipy==1.17.1
+soundfile==0.13.1
+librosa==0.11.0
+datasets==2.21.0
+accelerate==1.10.1
+pandas==3.0.5
+pyarrow==25.0.1
+regex
+audiotsm                 # WSOLA for the waveform speed-up arms (speed, speed_tri)
+
+# Phi-4-multimodal (loaded with trust_remote_code) needs these.
+peft==0.20.0
+backoff
+torchvision==0.21.0
+
+# Voxtral's processor needs this.
+mistral-common[audio]==1.11.7
+
+# Optional: audio decoding for some benchmark loaders.
+# av
+# torchaudio==2.6.0
+
+# Optional: building the natural long recordings (longaudio/natural/longnat_build.py, CPU only).
+# faster-whisper
+# rapidfuzz
+# imageio-ffmpeg
+# requests

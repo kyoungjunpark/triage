@@ -1,0 +1,271 @@
+sel_idx	role	rb_key	gold	n_opts	n_dedup	gold_rule	subcat	q_sha1
+0	train	mmau05:976cd4b0-1894-4a7e-ba61-e6e5f4f28453	B	4	0	exact	Phonological Sequence Decoding	1b841d06a8dc3eef6e12569fc827931d29091d63
+1	train	mmau05:c2289905-efb3-4552-a693-075ef24b5d57	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+2	train	mmau05:a9ce0e80-f522-4bfa-8737-26ec183d6287	A	4	0	exact	Phonemic Stress Pattern Analysis	60b4d3a4722638577d0a503042bca30b9402688a
+3	train	mmau05:f820f11a-5395-4e1b-8261-e2b7fa81c1a5	A	4	0	exact	Dissonant Emotion Interpretation	bd09b4c444e5a575e90d3fd59265beb27be25b09
+4	train	mmau05:e32b702b-b49b-483f-8d8d-f5238edbf7e2	A	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+5	train	mmau05:a21ff25d-39ee-4d64-a254-ca19a3707b39	B	4	0	exact	Event-Based Knowledge Retrieval	5fbe370581e3402558c59a506c12c2d083b94b50
+6	train	mmau05:a0dfb542-d77d-4303-bd11-34f20167a1e1	B	4	0	exact	Phonemic Stress Pattern Analysis	c578edba4e79b7754c9078e555891f16623a8080
+7	train	mmau05:7dbc57c2-4584-4edf-b34f-ed1d1716cdb7	A	4	0	exact	Multi Speaker Role Mapping	8daa6e7b0f6e63429d5ff2b003793a0b90181292
+8	train	mmau05:e4db0e63-1b72-40ad-9b6d-c83887a21745	B	4	0	exact	Event-Based Knowledge Retrieval	1b28ea11eb4bd5113931f29b7b57b41235aa6e05
+9	train	mmau05:7235d35a-373e-4ca9-9be3-310b4022a371	C	4	0	exact	Phonological Sequence Decoding	2426950bef03d9d841f0edab67795a6bf0b1f081
+10	train	mmau05:97552c53-4daa-469b-aa0a-3198ba2a7722	B	4	0	exact	Counting	a85006490ce147e046537484b9eb086776782822
+11	train	mmau05:13cd0db2-cb58-4141-886c-398f59a874cd	A	4	0	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+12	train	mmau05:427ba822-c000-4303-bf21-7da0a703efc2	C	4	0	exact	Phonological Sequence Decoding	751b3af96eeeec47469f4bb4ad1cdca515d736e5
+13	train	mmau05:26600e97-5df3-43be-80ed-ff817c078a77	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+14	train	mmau05:208630bc-e6e9-46f4-961b-b07c8bec88af	A	4	0	exact	Counting	ab8e667cb550c4b2dbb311620a1b6cb96793ac3e
+15	train	mmau05:999ce71c-8934-4579-b5dc-6e3b3af735ec	D	4	0	exact	Phonological Sequence Decoding	169a3dd2afc950884815dc29973cfbe0577efe70
+16	train	mmau05:a70b5358-7c03-4a84-a6a9-a11c0a64c2e3	C	4	0	exact	Counting	24856e6c1dd2fe8567c8cddbb6f290040410ac2d
+17	train	mmau05:c4bf1b86-65d1-403f-98bd-921ac784e4a6	C	4	0	exact	Emotion Flip Detection	0a6abacf6924bd62297010c183415af08481d6ee
+18	train	mmau05:c8c2df88-3c19-410e-9e05-fc4031cb8a67	A	4	0	exact	Event-Based Knowledge Retrieval	f106c4eb1c0a3c855a6491278256b9c7a453fc38
+19	train	mmau05:fec3402e-7883-45c0-90d4-38647f615dc3	B	4	0	exact	Phonemic Stress Pattern Analysis	8fa91232b83d4de6c281081620566a2bb4efb79e
+20	train	mmau05:3fb08817-a3c5-4c3e-8d25-5c866549c28b	A	4	0	exact	Multi Speaker Role Mapping	fca6fcda3f6b4f5e51257ca853f1c9c2c597a042
+21	train	mmau05:06f95aee-528e-4665-b718-ae876cc11b7c	A	4	0	exact	Dissonant Emotion Interpretation	1c0b4bf85b44d4bcd1e8090b23643cfb293b225f
+22	train	mmau05:b70acae1-3bf0-4367-9294-aac1d14a5303	C	4	0	exact	Phonemic Stress Pattern Analysis	9e7ffb08894b379ef8ead11a1aa4b2f42a4154d1
+23	train	mmau05:78bf1c95-9ee4-4746-bb66-fe91ff299090	A	4	0	exact	Event-Based Knowledge Retrieval	7a26dfd9988e967e36da2e59bde8f82a722e4ec4
+24	train	mmau05:2d861e76-cb19-4178-8eaa-137c892a5d84	D	4	0	exact	Phonemic Stress Pattern Analysis	e56a190f19ec8d85cce133466aa2b728dc0130a2
+25	train	mmau05:1c775741-0779-4868-9a8f-f531a559f6c0	C	4	0	exact	Dissonant Emotion Interpretation	bd09b4c444e5a575e90d3fd59265beb27be25b09
+26	train	mmau05:aa0c930c-11f7-406e-b717-5f138b57e21a	C	4	0	exact	Multi Speaker Role Mapping	8daa6e7b0f6e63429d5ff2b003793a0b90181292
+27	train	mmau05:22d498a3-17b1-4915-a38c-fe53835ba640	B	4	0	exact	Dissonant Emotion Interpretation	cf85df3c3d09001e60af1237199b86d582b46f0a
+28	train	mmau05:d54ae8ab-ab90-4721-8204-fb704be3e2c7	D	4	0	exact	Emotion Flip Detection	b4362317b168767f2f7851395156c99a1f6d7288
+29	train	mmau05:86cd240d-a013-4033-8b8d-458c91221111	A	4	0	exact	Event-Based Knowledge Retrieval	4dbe663051d88de30cb1c9836964b0042ef91bc7
+30	train	mmau05:889e087d-9d50-4fc1-8769-465cae7140b6	D	4	0	exact	Dissonant Emotion Interpretation	b73d63aa716378a1e001fc0ebd132ddec5412208
+31	train	mmau05:002ebba8-7aa4-445b-aab3-ed17e592cd30	C	4	0	exact	Dissonant Emotion Interpretation	79efc4376395835cca1c74303ac0133cfd9f5cb6
+32	train	mmau05:62b58932-80b8-4c3b-8229-cf356ad7d059	C	4	0	exact	Dissonant Emotion Interpretation	1c0b4bf85b44d4bcd1e8090b23643cfb293b225f
+33	train	mmau05:9f83cb33-2daa-462b-99fd-5eee5e8345a7	A	4	1	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+34	train	mmau05:5248f4c4-03dc-40fe-9c66-1916f2ccb472	A	3	1	exact	Phonemic Stress Pattern Analysis	8a5eadc167a7022c2ad49e44132ababbeeefb618
+35	train	mmau05:71b00c77-c045-4f34-803f-85352c5ca940	B	4	0	exact	Dissonant Emotion Interpretation	b73d63aa716378a1e001fc0ebd132ddec5412208
+36	train	mmau05:f1ead136-481b-430d-a08f-1b285b75db68	A	4	0	exact	Conversational Fact Retrieval	6dde1ba45a56d424aad25ff85ff0bbb6b731bfb3
+37	train	mmau05:aba65a16-c0d0-42fe-b963-7f5f6143dbf0	A	4	0	exact	Event-Based Knowledge Retrieval	3c5bdaadfc7199d7be504348c5eb3c0405fb0ad9
+38	train	mmau05:f4ef9f4a-ba35-4424-9a63-eb3a72085479	A	4	0	exact	Conversational Fact Retrieval	4089f87508dba3b39129494637a2d3fad6b75973
+39	train	mmau05:bc9a6036-2011-42af-bd0f-f1a62a69823a	A	4	0	exact	Phonemic Stress Pattern Analysis	8a5eadc167a7022c2ad49e44132ababbeeefb618
+40	train	mmau05:d0fb55d9-5a83-4d8f-9927-b1c7edfd52a5	C	4	0	exact	Event-Based Knowledge Retrieval	259618b9b5b55735ddc8f747ba6b085612055d4a
+41	train	mmau05:f8e9b625-6561-41bc-9046-291a9d933837	A	4	0	exact	Conversational Fact Retrieval	7d7995de2437139d0833c8a333bfe67c2aeafc61
+42	train	mmau05:381f854d-d5b7-4f02-a2a8-6afeb378d261	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+43	train	mmau05:8b4ac0fd-1ddf-4ca6-90db-4f851366c334	A	3	1	exact	Phonological Sequence Decoding	2b46cc0581f968646edc5e55352cceecfe5d3a00
+44	train	mmau05:b371a741-748e-4065-8826-f5bd07dc3979	D	4	0	exact	Multi Speaker Role Mapping	4d7f0fa8793e5aea4668d3a8d5069a8d745a2735
+45	train	mmau05:c8802ef5-caa1-4259-8820-3bb4456a728f	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+46	train	mmau05:cde380fe-1583-4bfb-b964-2f80f93e46b5	A	4	0	exact	Event-Based Knowledge Retrieval	0fae380d9de8a47ac56523eff6f25ec5be38d6e6
+47	train	mmau05:faa5e92a-8de6-49e1-b72e-bd4defebd794	B	4	1	exact	Emotion State summarisation	928ca66963d500aa3b6a54404f5694dbfe6dfc97
+48	train	mmau05:d53ada91-8686-465c-8a09-fd8e4e434af7	A	4	0	exact	Conversational Fact Retrieval	8faa6ab7e5b7340d31969f5e7a430c4ed9013dc5
+49	train	mmau05:c9af67f1-bc34-4afb-86b9-889ae2743be9	D	4	0	exact	Emotion State summarisation	4ee20eaaaf0bd063ed6dd99ff67cfaff927aa71e
+50	train	mmau05:ecff09e3-ce7e-4b0e-ad97-3933abd8181b	A	4	0	exact	Event-Based Knowledge Retrieval	206dfdbabc765aa09e4f5163dc1b5c1e4caa5988
+51	train	mmau05:2dffdf0a-5558-4b61-981c-9d62af91f251	C	4	0	exact	Dissonant Emotion Interpretation	b73d63aa716378a1e001fc0ebd132ddec5412208
+52	train	mmau05:a0fe997b-bcef-498c-86bc-d73a8e855355	C	4	0	exact	Multi Speaker Role Mapping	8daa6e7b0f6e63429d5ff2b003793a0b90181292
+53	train	mmau05:3ffe9ee1-8d66-4542-aab3-b40fbde3f157	A	4	0	exact	Dissonant Emotion Interpretation	26087cd590aacc0d8331abfaaa55e87c3690b2ca
+54	train	mmau05:b177acaa-7912-49b6-8b1d-3a3a8fb29289	B	4	0	exact	Emotion Flip Detection	5cde69aaf4d135dc97795dbdab2b0b3a77993132
+55	train	mmau05:6966bbc3-e2c0-40f4-9002-90983182b802	C	4	0	exact	Emotion Flip Detection	0b8ab715f7726503957b945d21c69414e0967511
+56	train	mmau05:2705d1a7-e4aa-448b-98d3-df8d668e4a5a	B	4	1	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+57	train	mmau05:93c1c06a-ef2f-4112-8ffe-7c7f3154dcde	B	3	1	exact	Phonological Sequence Decoding	3554cd62e20e69f89b58d40e5b7f294a5963687a
+58	train	mmau05:832c3bd5-97b3-4f93-8fe6-e7368657a210	D	4	0	exact	Counting	688c7980d7d84485f0f7c490f5eef3edf4f0c8f9
+59	train	mmau05:9685984a-9330-45c8-8d90-5de8068b5861	A	4	0	exact	Event-Based Knowledge Retrieval	930a68dc7a48cbf8ab25fc6e2fc99fad1493fd05
+60	train	mmau05:27e5a06f-564c-4855-a29f-4a23f7b64ff6	B	4	0	exact	Phonemic Stress Pattern Analysis	604e67086442899e58fb047cec62a48f6ef2cad0
+61	train	mmau05:8d0b0306-d8d8-4236-9065-2c43ef907ef0	B	4	0	exact	Counting	f345b554fc34ccfe046377dde2082c3f96929eaa
+62	train	mmau05:0d46136b-5249-4ca9-a761-705686ec60b9	D	4	0	exact	Phonological Sequence Decoding	67d94d1cbbccb03f9b6f70296c29f885fefe5561
+63	train	mmau05:47ae81d9-8cb5-4267-9394-2f511cc84871	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+64	train	mmau05:e9b38c9f-d91f-4356-b527-e5d395238b18	D	4	0	exact	Multi Speaker Role Mapping	f80e87435d7eeeb8bc922066fd92848abb7c7ead
+65	train	mmau05:479a30cf-3c11-41f5-9fce-633b1ea2eb3e	B	5	0	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+66	train	mmau05:8bc5daaf-8f39-4dcd-983d-a2eec729bc31	B	4	0	exact	Emotion Flip Detection	b4362317b168767f2f7851395156c99a1f6d7288
+67	train	mmau05:24d64f05-1113-4081-847f-60023addbae7	C	4	0	exact	Multi Speaker Role Mapping	b8a77146cd5e646547d243ce3f29d40ed9bc1ef6
+68	train	mmau05:cc3ba5df-e272-4ff7-9688-fb3fc76757c1	B	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+69	train	mmau05:1e451b5e-a8fb-4d7a-84ef-8314dfdec076	B	4	0	exact	Phonemic Stress Pattern Analysis	c578edba4e79b7754c9078e555891f16623a8080
+70	train	mmau05:672a3ea9-ddf8-4316-a220-9325ff02d0ec	D	4	0	exact	Dissonant Emotion Interpretation	cf85df3c3d09001e60af1237199b86d582b46f0a
+71	train	mmau05:a6571f36-993f-4c5f-8bd0-31610d787bed	A	4	0	exact	Dissonant Emotion Interpretation	13aa07fe696c7688cc110d42b3961416873c8e83
+72	train	mmau05:d4732336-0c48-4484-9d55-3230ab222f05	D	4	0	exact	Event-Based Knowledge Retrieval	94b0703f77f41c3233cf5c2a39a00c7078843291
+73	train	mmau05:be91d038-3a5e-4334-b264-5c3870b1e59c	B	4	0	exact	Phonemic Stress Pattern Analysis	60b4d3a4722638577d0a503042bca30b9402688a
+74	train	mmau05:b86317c4-d42b-43fa-a4b3-c892dff8cfe5	C	3	1	exact	Phonological Sequence Decoding	763daf66a660f2a66712ecde0135d170dea9358b
+75	train	mmau05:12ea6970-e532-4549-80c7-353c7ae6ce8b	D	4	0	exact	Event-Based Knowledge Retrieval	205e2e80df9ba55087b6b8762debc4a401fa3a37
+76	train	mmau05:c1e78721-e1ec-4cb8-9a09-4cc95747b587	A	4	0	exact	Counting	24856e6c1dd2fe8567c8cddbb6f290040410ac2d
+77	train	mmau05:f9242c86-7183-47e9-aa95-26b453ce2bc1	D	4	0	exact	Dissonant Emotion Interpretation	b4432e3d5cabc471f1cdee0519c80e0969b6f19b
+78	train	mmau05:520aea17-b159-4d22-ad68-978fcc152e27	D	4	0	exact	Dissonant Emotion Interpretation	13aa07fe696c7688cc110d42b3961416873c8e83
+79	train	mmau05:9f6d4d7b-057e-49ff-88dd-ef3cb0621ef2	A	4	0	exact	Emotion Flip Detection	d29a64c60e8677730b0789208e4a54c5dae49861
+80	train	mmau05:594798f5-f0dc-416f-b7d8-4f4db8ddf4b3	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+81	train	mmau05:e480a6d2-6c05-4820-a721-582dbe0f0917	A	4	0	exact	Key highlight Extraction	2794b66a482992b6bbcd4849978ca9448a00f0c0
+82	train	mmau05:f451db46-7306-4f97-867c-db846e03f759	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+83	train	mmau05:bfdbc505-1851-43bd-986b-a2bbef472f81	D	4	0	exact	Counting	24856e6c1dd2fe8567c8cddbb6f290040410ac2d
+84	train	mmau05:ac85ba57-edc0-4ccb-aa61-ce50f4af7650	C	4	0	exact	Phonemic Stress Pattern Analysis	8c75023f254689a160a22c6d3bcde9370cf3f773
+85	train	mmau05:9a394489-4d24-4e85-8148-b89e87e363b2	A	4	0	exact	Key highlight Extraction	e99fb16e34825f6055246e4ce83a587b0bf05a4a
+86	train	mmau05:6d3e431a-ba0c-4914-afa5-9d154ba32eff	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+87	train	mmau05:93502563-c3f3-411e-826b-5e3736d703e1	C	4	0	exact	Conversational Fact Retrieval	7f559dad9997ecbf562e8d92c8623326d670ba27
+88	train	mmau05:aaedb051-562e-4edc-b261-dccd3f329110	C	4	0	exact	Dissonant Emotion Interpretation	bd09b4c444e5a575e90d3fd59265beb27be25b09
+89	train	mmau05:25941a11-499f-420c-a65c-26417a8378b4	D	4	0	exact	Counting	a48b6ba4d125ab921f070625e24a7e8406eef1ea
+90	train	mmau05:8105129d-e232-4255-9588-8a1fed9cab29	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+91	train	mmau05:af7e9a6f-654a-4869-a781-245a103ce773	A	4	1	exact	Emotion State summarisation	4ee20eaaaf0bd063ed6dd99ff67cfaff927aa71e
+92	train	mmau05:6f89408d-fd68-471f-91b5-20839071324b	B	4	0	exact	Multi Speaker Role Mapping	f80e87435d7eeeb8bc922066fd92848abb7c7ead
+93	train	mmau05:4ef68d01-f537-44fc-bffe-9f05fa48e5cd	D	4	0	exact	Emotion Flip Detection	0b8ab715f7726503957b945d21c69414e0967511
+94	train	mmau05:7d857919-89a2-42ca-9cd8-bd75ad56a147	A	4	0	exact	Dissonant Emotion Interpretation	80ed88e471563e2a3b61ef1a80b36992a1e96349
+95	train	mmau05:71a3ee2e-8367-4940-a173-8e38c3a5236c	A	4	0	exact	Phonemic Stress Pattern Analysis	8c75023f254689a160a22c6d3bcde9370cf3f773
+96	train	mmau05:38dbb2bf-62ca-4ecd-9ece-0618e060f6b3	C	4	0	exact	Event-Based Knowledge Retrieval	979b9beb2a038a41bbeef08fd4d58c0ca77479c2
+97	train	mmau05:1b1df9d5-9795-46cf-bb5d-accd23a337b7	B	4	1	exact	Emotion State summarisation	692d41dd95fde0290284d7aa0cce1f33aa68dcca
+98	train	mmau05:becaaa03-b09e-4d3e-bf28-c119d646666d	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+99	train	mmau05:ea8a2fc9-500f-46f2-bf97-bd86c10e8cd0	B	4	0	exact	Multi Speaker Role Mapping	15b49942c0b96121769191659136103fac53bb6b
+100	train	mmau05:e19a27f5-b68f-46fe-a0d7-53b8ef9dc4b8	B	4	0	exact	Phonological Sequence Decoding	bdb2e1e81a5b12c714c1e7ff0dd7a3e501fa8aa7
+101	train	mmau05:a0125222-5e3e-4f96-86db-8a19f6782720	B	4	0	exact	Phonological Sequence Decoding	00caf238a5f71e1785e04f43a58f9bf7da1e6b5f
+102	train	mmau05:8389a090-af5c-4d60-8238-6cabbd59532a	A	4	0	exact	Conversational Fact Retrieval	8d1e48fc25df86c17b721674b6417c8bda3d1813
+103	train	mmau05:ed934345-29e0-4511-b12f-a66d160b9fd5	D	4	0	exact	Event-Based Knowledge Retrieval	400ffd3467c370816bf5de08ab91cc39ecb888cc
+104	train	mmau05:1a973e6b-0dc9-4d13-98f2-f9fbdceca521	C	4	0	exact	Counting	24856e6c1dd2fe8567c8cddbb6f290040410ac2d
+105	train	mmau05:80bba9ee-7688-486c-a9b6-62ece6aa4e68	A	4	0	exact	Multi Speaker Role Mapping	8daa6e7b0f6e63429d5ff2b003793a0b90181292
+106	train	mmau05:094092a6-ae74-4d35-84c3-aeade18bf525	A	4	0	exact	Dissonant Emotion Interpretation	26087cd590aacc0d8331abfaaa55e87c3690b2ca
+107	train	mmau05:8b092633-c60c-4d2e-820e-4c92bb650db9	B	4	0	exact	Phonemic Stress Pattern Analysis	75dd33edf49232a613ba7799a5433b781b28096f
+108	train	mmau05:3c4fa8f8-972a-4dcb-a24b-e5d1039dd23f	B	2	0	exact	Phonological Sequence Decoding	d800358595719ad3f2806a31c9a386d43e263e07
+109	train	mmau05:8d99e9aa-2034-42c9-9c23-6adbf10759a1	A	4	0	exact	Phonemic Stress Pattern Analysis	8a5eadc167a7022c2ad49e44132ababbeeefb618
+110	train	mmau05:421fcbf8-7f60-4770-8923-512323e5efba	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+111	train	mmau05:6a908142-3150-4d8e-9704-8c987edfb0dc	D	4	0	exact	Dissonant Emotion Interpretation	79efc4376395835cca1c74303ac0133cfd9f5cb6
+112	train	mmau05:f4c0c09c-7023-4874-83ee-46a8b944a1aa	A	4	0	exact	Key highlight Extraction	3d70829ff5e7e7640f8c96c5f95e7acafac1e41b
+113	train	mmau05:660ec87b-c30a-4f38-a6b6-eac2beb8589d	A	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+114	train	mmau05:f995bc92-74f6-4e69-94b8-bf6e073fa19f	D	4	0	exact	Phonemic Stress Pattern Analysis	ecc155df31f4a097e1e41a56721f252620604a56
+115	train	mmau05:8af84161-0840-4c9c-b2cc-3c82fc34f169	C	5	0	exact	Emotion State summarisation	e2fefb45185070c30d32d1328646711be31243d9
+116	train	mmau05:6f2d6278-99f5-452f-baad-d03ba797bc37	A	4	0	exact	Multi Speaker Role Mapping	6ee1f6bd3ad27cb38e48cb1888c8f5c73aa73cef
+117	train	mmau05:9b7323cf-9c01-46d3-893f-a7c95f319349	A	4	0	exact	Event-Based Knowledge Retrieval	4bbcafb0535aa1ccb1a9b62e1339f4106d1502ab
+118	train	mmau05:73efeae9-07a4-45de-b6df-edafc36d2961	B	4	0	exact	Emotion Flip Detection	6f1d4f0d55c23170c01aaca7e79d7f674c270165
+119	train	mmau05:aa78bd82-3552-436d-af9e-e2145c95393e	C	4	0	exact	Event-Based Knowledge Retrieval	882eba57775f39e138bb440ca2ead39f48214819
+120	test	mmau05:3bb27627-0763-4a7f-99c7-5e4c88f85979	A	4	0	exact	Counting	ab8e667cb550c4b2dbb311620a1b6cb96793ac3e
+121	test	mmau05:df0efcb1-083d-4025-999e-073ad1c3f9a4	B	4	0	exact	Emotion Flip Detection	bf0e4ea7163311abe1aa9ecb9aefc44267d48ead
+122	test	mmau05:61f2cd0b-ed43-4e1b-aa48-112b1129e1c5	C	4	0	exact	Multi Speaker Role Mapping	f80e87435d7eeeb8bc922066fd92848abb7c7ead
+123	test	mmau05:b4180fa8-96a9-4211-8059-d03d65eb2f04	B	4	0	exact	Multi Speaker Role Mapping	47f3ea7488fc5013a9521f80b1531748d522b7e6
+124	test	mmau05:9ba205b2-fe78-47c7-bbf4-c2c9b94f517e	C	4	0	exact	Multi Speaker Role Mapping	b8a77146cd5e646547d243ce3f29d40ed9bc1ef6
+125	test	mmau05:26476a60-839f-45cb-982f-ab3c59e1bf8e	D	4	0	exact	Key highlight Extraction	f9e91248d7a0c618d947accc8670f74f2bcc8554
+126	test	mmau05:8d48495f-e545-43cc-9383-53fe6d438c61	D	4	0	exact	Event-Based Knowledge Retrieval	92dd5009e0baa9165417e67ebc12eae24fd23e38
+127	test	mmau05:f006b068-45b1-4bf6-9118-f03f5f67c7b9	D	4	0	exact	Event-Based Knowledge Retrieval	782219f9d9d5fe1bfd604149f99672db51b111b6
+128	test	mmau05:be645c09-f646-45af-9ce9-730069723b65	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+129	test	mmau05:08267cd7-ef33-4aae-9351-047b6cbeaa0c	A	4	0	exact	Phonological Sequence Decoding	490dfcb2c39a8a92aa6f31ec5ab4538e5dfe8263
+130	test	mmau05:5398e7ca-79c1-439b-80dd-fff437aaa772	D	4	0	exact	Multi Speaker Role Mapping	47f3ea7488fc5013a9521f80b1531748d522b7e6
+131	test	mmau05:b1706b12-cd87-448f-b2e4-94a3e6712141	D	4	0	exact	Phonemic Stress Pattern Analysis	6c14b559d7b20de6bcc01bed2210926800b2f4ed
+132	test	mmau05:35cc0b00-e3db-45bd-8544-4c0c5cbb3396	A	4	0	exact	Emotion Flip Detection	c157b633a56fb1b076dfd8dc9bdab19dd4c0cc7f
+133	test	mmau05:854ff842-d711-4214-8192-0b52fd5e9fb1	A	4	0	exact	Conversational Fact Retrieval	b640c0adb8d88491cb85bf59ce66e97961955c27
+134	test	mmau05:5e6c9baa-585f-480e-a89f-7ea18b4292a2	A	4	1	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+135	test	mmau05:f7b818f0-75c2-4a25-9753-779f975f6252	D	4	0	exact	Dissonant Emotion Interpretation	cf85df3c3d09001e60af1237199b86d582b46f0a
+136	test	mmau05:a063e4d1-15cf-4ced-a9d5-8130d629c604	A	4	0	exact	Emotion Flip Detection	6f1d4f0d55c23170c01aaca7e79d7f674c270165
+137	test	mmau05:d789c9cd-bd32-4610-9a97-f4ab83959375	B	4	0	exact	Phonemic Stress Pattern Analysis	0dcf248b39c7c552529e728636b83e6805b9c9d1
+138	test	mmau05:87326e29-9675-4105-aa7c-d51e98b51011	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+139	test	mmau05:0fbc3dde-70c0-4352-a4ff-66551d9f2a43	B	4	0	exact	Dissonant Emotion Interpretation	26087cd590aacc0d8331abfaaa55e87c3690b2ca
+140	test	mmau05:58987ac8-0f11-41c2-9789-3efd40631a81	A	4	0	exact	Key highlight Extraction	e99fb16e34825f6055246e4ce83a587b0bf05a4a
+141	test	mmau05:7722117e-32fc-4786-813a-3a5666e449e0	D	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+142	test	mmau05:6daf1dda-fdac-44fc-bcea-a8d8ae5366af	D	4	0	exact	Emotion State summarisation	4ee20eaaaf0bd063ed6dd99ff67cfaff927aa71e
+143	test	mmau05:760e99b1-09aa-479b-b90d-c3c581076e0d	B	4	0	exact	Phonemic Stress Pattern Analysis	8fa91232b83d4de6c281081620566a2bb4efb79e
+144	test	mmau05:a718dccd-d1c6-465d-a659-c398fabed86d	D	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+145	test	mmau05:40c9c875-1922-4e1e-adc9-076432418a02	A	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+146	test	mmau05:ae91627d-43d4-475e-8c6f-e74c38fa7fc9	D	4	0	exact	Multi Speaker Role Mapping	47f3ea7488fc5013a9521f80b1531748d522b7e6
+147	test	mmau05:a3af9286-2cf5-40fe-87d0-a74da303330e	B	4	0	exact	Phonemic Stress Pattern Analysis	8a5eadc167a7022c2ad49e44132ababbeeefb618
+148	test	mmau05:dd2f3e8d-cca8-42fc-bf0a-b6ce0ac27dae	A	4	0	exact	Phonological Sequence Decoding	3a44d0188f8e21f6fb0d7a266718eafe9a856449
+149	test	mmau05:d9d7f111-da32-47cb-baa0-fd5ba4e4bca1	A	4	0	exact	Phonemic Stress Pattern Analysis	df917b92a56e06e37bcffc702d35a812f08ebc82
+150	test	mmau05:20cf7678-509c-41fc-9d1c-4a1f000513ee	B	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+151	test	mmau05:1b9e32b8-cf8e-42d6-bc08-292ad5857d67	C	4	0	exact	Phonemic Stress Pattern Analysis	52ed80e921c04952326291e8898d912f3d08ea4a
+152	test	mmau05:8399f1ff-a7aa-40d0-a2de-b3e8af17ecfa	A	4	0	exact	Dissonant Emotion Interpretation	80ed88e471563e2a3b61ef1a80b36992a1e96349
+153	test	mmau05:a4643815-8b38-4b89-8a19-b8e068e209ba	C	5	0	exact	Emotion State summarisation	e2fefb45185070c30d32d1328646711be31243d9
+154	test	mmau05:a2684a06-6eca-4aa8-8fdf-aa8f063e5492	C	4	0	exact	Phonemic Stress Pattern Analysis	8fa91232b83d4de6c281081620566a2bb4efb79e
+155	test	mmau05:dbe1cef1-a02d-4556-92d2-a9eaff9315c0	A	4	0	exact	Key highlight Extraction	f14c4aed21d1d1a57b0ac5477131c76c81310bc3
+156	test	mmau05:87ee70c8-8d04-49db-ac4b-c40ef625961c	D	4	0	exact	Key highlight Extraction	17248981df4856e6a2453060e6471f1b8c38f50e
+157	test	mmau05:596091f2-5107-4184-8a92-63e002616e05	D	4	0	exact	Emotion Flip Detection	52a97461ee7d7d97b1516c8e283200c3c33dfe2d
+158	test	mmau05:06483ca8-fc50-4c30-a6e9-5d94b59245c7	B	4	0	exact	Multi Speaker Role Mapping	4d7f0fa8793e5aea4668d3a8d5069a8d745a2735
+159	test	mmau05:2b6096e7-a66f-451f-886b-8210e362f84b	A	4	0	exact	Event-Based Knowledge Retrieval	f68bdd1cd2c067552f129922ec3ba54d66b787cb
+160	test	mmau05:f37f225c-98a7-47c9-bce6-35409ad56407	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+161	test	mmau05:bde66a57-3413-4b5d-82e5-ffc5d33efc01	B	4	0	exact	Dissonant Emotion Interpretation	13aa07fe696c7688cc110d42b3961416873c8e83
+162	test	mmau05:2783e849-9174-4f84-abe6-45abf50f6d2b	A	4	0	exact	Phonological Sequence Decoding	777ecf89b646845f47e3e493ac518cd511fb5eef
+163	test	mmau05:516653d5-79d7-404e-a208-62367fdc59b7	B	4	0	exact	Dissonant Emotion Interpretation	13aa07fe696c7688cc110d42b3961416873c8e83
+164	test	mmau05:f90bd163-fe58-4a18-bfdb-a75728c1fce8	D	4	0	exact	Event-Based Knowledge Retrieval	b2dbbb1ebe87ccfb4780302ba82e89c927701cfe
+165	test	mmau05:ea71891f-e931-41f9-a093-c3442c5683ed	A	4	0	exact	Event-Based Knowledge Retrieval	09132952e6b49dc18bf8bea6536a54980004a83f
+166	test	mmau05:35330c05-c50f-4f30-80b1-263c61357866	B	5	0	exact	Emotion State summarisation	e2fefb45185070c30d32d1328646711be31243d9
+167	test	mmau05:d77e9fec-1516-4252-a8a2-65e5df8b8e47	A	4	0	exact	Multi Speaker Role Mapping	fca6fcda3f6b4f5e51257ca853f1c9c2c597a042
+168	test	mmau05:855e33dd-c689-4ea5-9567-1df40e0ab7c4	D	4	0	exact	Phonemic Stress Pattern Analysis	c578edba4e79b7754c9078e555891f16623a8080
+169	test	mmau05:c840f9cc-8b26-4f0b-b8a8-1a2b5e12301a	D	4	0	exact	Counting	ab8e667cb550c4b2dbb311620a1b6cb96793ac3e
+170	test	mmau05:e5babee5-f882-4363-b820-58b1af41c028	D	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+171	test	mmau05:a370dd7d-ec74-4b7f-ac1d-9294c2bcad5c	A	4	0	exact	Multi Speaker Role Mapping	4d7f0fa8793e5aea4668d3a8d5069a8d745a2735
+172	test	mmau05:5c793ad0-ee27-4cd3-b311-1509fe746962	D	4	0	exact	Counting	a85006490ce147e046537484b9eb086776782822
+173	test	mmau05:463cd0e0-cb9a-4b12-833e-c727adf7708c	D	4	0	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+174	test	mmau05:b09b362f-110a-4829-b94a-8337cd1a906b	A	4	0	exact	Conversational Fact Retrieval	f3b86d4d8452b34c73ba702ff5ac7f5b5a4791f3
+175	test	mmau05:2ac88129-1a51-41fd-8443-37dd4b070b05	C	4	0	exact	Counting	1fd697ce0c9e48efff99a676358c010f736a797f
+176	test	mmau05:7ac5d87a-fe44-46d2-962d-22998eddecc4	D	4	0	exact	Event-Based Knowledge Retrieval	d5caf7256df4d509519d7ff0d3f6ddfe642db69e
+177	test	mmau05:aac87e2d-60cd-4ca9-b3e4-5416d3b12072	A	4	0	exact	Multi Speaker Role Mapping	b8a77146cd5e646547d243ce3f29d40ed9bc1ef6
+178	test	mmau05:af441fb6-74a9-486f-a7b3-65882313698d	C	4	0	exact	Multi Speaker Role Mapping	47f3ea7488fc5013a9521f80b1531748d522b7e6
+179	test	mmau05:1f4f577d-8e92-4725-99a5-20ffcf24ba36	B	4	0	exact	Dissonant Emotion Interpretation	cf85df3c3d09001e60af1237199b86d582b46f0a
+180	test	mmau05:7121aef9-0ed1-432e-87b7-22d401526247	D	4	0	exact	Phonemic Stress Pattern Analysis	a2b8bec77888d10a811a2d1cb5eaa5bb797a5534
+181	test	mmau05:1b3edeac-e7c4-439b-98b4-23776c6f7f54	B	4	0	exact	Counting	ab8e667cb550c4b2dbb311620a1b6cb96793ac3e
+182	test	mmau05:85ca4722-71ec-47dd-b3e2-8337d376a513	D	4	0	exact	Phonemic Stress Pattern Analysis	a553d4ae74ff08b1ea9959885166b520f752eaff
+183	test	mmau05:d1f3a142-682c-46ca-876a-293be9afb88b	B	4	0	exact	Phonemic Stress Pattern Analysis	604e67086442899e58fb047cec62a48f6ef2cad0
+184	test	mmau05:107510b7-f372-4cf7-abb4-0a042b7d7db8	A	4	0	exact	Key highlight Extraction	e99fb16e34825f6055246e4ce83a587b0bf05a4a
+185	test	mmau05:c12946ac-b0b0-4cec-828e-bd66a6abbea1	A	4	0	exact	Conversational Fact Retrieval	6d4feae73658d1feaad678a1a66b90e8fc9c1de7
+186	test	mmau05:f0e1ff2d-d002-422a-b2fd-348273d731dd	D	4	0	exact	Emotion Flip Detection	0a6abacf6924bd62297010c183415af08481d6ee
+187	test	mmau05:7c58f831-316f-460d-a4b5-399b8490b245	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+188	test	mmau05:107d1b67-4743-4905-adaf-24e23de3cb16	B	4	0	exact	Counting	017a4f766075dd08b90e82316342f41df2aedd38
+189	test	mmau05:4e96cbe1-bf9a-4b47-b5eb-63ff69cd97c2	A	4	0	exact	Event-Based Knowledge Retrieval	290554baedc7e0a442a151e66eef0b6554a3fb25
+190	test	mmau05:ab53be54-3300-4964-b943-82feae51d6cd	D	4	0	exact	Phonemic Stress Pattern Analysis	8fa91232b83d4de6c281081620566a2bb4efb79e
+191	test	mmau05:4452ab49-197b-4e61-8eb5-458999f0e914	B	4	0	exact	Dissonant Emotion Interpretation	13aa07fe696c7688cc110d42b3961416873c8e83
+192	test	mmau05:91eb5cf6-e889-495e-81b6-8756eb629e59	C	3	1	exact	Phonological Sequence Decoding	1fc1af53e091ad823e77e71ab4a686c93fb3dcd4
+193	test	mmau05:7e68bc7b-2ab8-48a9-88db-bcc7b2e0dd5e	B	4	0	exact	Event-Based Knowledge Retrieval	7f392555932e1c79afa955be89d832f57cd48371
+194	test	mmau05:16964657-d35e-426a-8c3e-6aac228a2577	A	3	1	exact	Phonemic Stress Pattern Analysis	8c75023f254689a160a22c6d3bcde9370cf3f773
+195	test	mmau05:7aa85650-7df8-42cd-a612-0d1706ce5fec	A	4	0	exact	Phonological Sequence Decoding	3381296df8e6b6dd7cdb475bdab7a3f728471621
+196	test	mmau05:e6e02fec-0241-40d6-a0f5-7d79d60b9649	A	5	0	exact	Emotion State summarisation	e2fefb45185070c30d32d1328646711be31243d9
+197	test	mmau05:2d668257-f627-4f80-b640-eca0c1522297	D	4	0	exact	Emotion Flip Detection	bf0e4ea7163311abe1aa9ecb9aefc44267d48ead
+198	test	mmau05:e3c6ba04-1aca-4511-9d88-d26107ca98d7	C	4	0	exact	Emotion State summarisation	4ee20eaaaf0bd063ed6dd99ff67cfaff927aa71e
+199	test	mmau05:59623fb5-f9db-45dc-bf1e-f72d477feaf8	C	4	0	exact	Counting	5b8738a2c4f77e05c0a47e2f2209e8e0005e3cb1
+200	test	mmau05:94c8ff63-d1b8-4f83-b4de-6f78299c59e0	A	4	0	exact	Conversational Fact Retrieval	92a2391bf401fc9442a4e9fd57bee58b903a505b
+201	test	mmau05:56105b0b-057f-403a-b877-b4ac8f555037	B	4	0	exact	Dissonant Emotion Interpretation	26087cd590aacc0d8331abfaaa55e87c3690b2ca
+202	test	mmau05:ff8ea71a-63e2-4a59-9f4f-f7620c2b5bb6	A	4	0	exact	Emotion Flip Detection	d29a64c60e8677730b0789208e4a54c5dae49861
+203	test	mmau05:b857dd9a-7f5e-4f26-acfd-de2bc8cf4f06	B	4	0	exact	Dissonant Emotion Interpretation	bd09b4c444e5a575e90d3fd59265beb27be25b09
+204	test	mmau05:1d9d7024-7eed-4fb5-8358-0526d3d9c49f	D	4	1	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+205	test	mmau05:0bbc588e-8c88-4b0e-8b27-2dfa208acc02	A	4	0	exact	Dissonant Emotion Interpretation	13aa07fe696c7688cc110d42b3961416873c8e83
+206	test	mmau05:49e9a52a-ca63-43ca-98d7-baf8c1337f88	B	4	0	exact	Multi Speaker Role Mapping	4d7f0fa8793e5aea4668d3a8d5069a8d745a2735
+207	test	mmau05:f4d842a3-faf6-40dd-8cf6-ee0f756bdb9a	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+208	test	mmau05:c73e9517-e97d-48f7-832e-41809313bf89	C	4	0	exact	Counting	688c7980d7d84485f0f7c490f5eef3edf4f0c8f9
+209	test	mmau05:cf52aadd-c327-4435-8d7e-3d552862b942	C	3	1	exact	Phonological Sequence Decoding	64300ec66633cfd169d05bfc41a777b68cf2d017
+210	test	mmau05:e3254a02-d2eb-45b1-a810-eaf6998498bc	D	4	0	exact	Phonemic Stress Pattern Analysis	52ed80e921c04952326291e8898d912f3d08ea4a
+211	test	mmau05:cd086b12-e6a1-460c-ace1-357e68d92eb2	D	4	0	exact	Phonemic Stress Pattern Analysis	9e7ffb08894b379ef8ead11a1aa4b2f42a4154d1
+212	test	mmau05:7634ba47-3115-4b9c-b111-ec13f043dbf0	D	4	0	exact	Event-Based Knowledge Retrieval	66bdb0a9d038642c25822cc13ceac8b8496bb246
+213	test	mmau05:87c3c985-3a3b-475f-8ded-458b64c0ad82	B	4	0	exact	Phonemic Stress Pattern Analysis	a553d4ae74ff08b1ea9959885166b520f752eaff
+214	test	mmau05:12ac8911-0751-4ce3-a1d4-9f9879fe3cff	A	4	0	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+215	test	mmau05:cb8fb592-88ec-448f-9ba2-6983fb6d2d19	B	4	0	exact	Event-Based Knowledge Retrieval	5c3b220809764eb10461309c3e6ab256346ba2c4
+216	test	mmau05:603dfbf0-e0c5-4c13-b809-b0dc0eb03752	A	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+217	test	mmau05:9272b29d-40a6-4920-b109-fb5e497c8d27	A	4	0	exact	Key highlight Extraction	43a533bf472d5d3f6b77272b3c41da5b87dc2a8d
+218	test	mmau05:bdca6759-d612-47fe-821c-1d0f0e003842	A	4	0	exact	Key highlight Extraction	fb3cb7d0d4b1f39c937aecfb625f54f54d6c6e38
+219	test	mmau05:7a771394-3d0d-4e49-b828-63cae297ccda	B	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+220	test	mmau05:48780513-ea63-4c6a-95ce-f02413b467b9	C	4	0	exact	Phonemic Stress Pattern Analysis	8fa91232b83d4de6c281081620566a2bb4efb79e
+221	test	mmau05:9de3c090-27e0-4b4b-9e58-d8549460d664	B	4	1	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+222	test	mmau05:4282785a-d7f9-46a5-9c11-bec05ae4b7c2	C	4	0	exact	Emotion Flip Detection	6f1d4f0d55c23170c01aaca7e79d7f674c270165
+223	test	mmau05:6658e43e-f56d-44a2-ab80-6c73a40ee713	D	4	0	exact	Key highlight Extraction	71922f190c799130971b80649e07cb40d64c8977
+224	test	mmau05:a7ae8690-6394-4d8c-9567-9dd399fe7531	C	4	0	exact	Phonemic Stress Pattern Analysis	c578edba4e79b7754c9078e555891f16623a8080
+225	test	mmau05:692ba369-6437-4e4e-9c1b-54a80abd868f	A	4	1	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+226	test	mmau05:1c6896a1-b123-4c1b-876d-458d6dfa43a4	B	5	0	exact	Emotion State summarisation	96e0cb87b070c1d2a095ba48eb927a6fe2775647
+227	test	mmau05:b74831c1-06e5-4c58-b965-f7a7b8ed42cd	D	4	0	exact	Key highlight Extraction	a1e648cccc02c6be19a23821e2bab5fdafb8dda5
+228	test	mmau05:9ebc1037-d01d-4078-879c-1ab873f71ab0	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+229	test	mmau05:750a196d-ad01-4017-9db9-67e41ae5a88c	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+230	test	mmau05:fb032686-26ff-4130-b419-9b3e55ceba11	D	4	0	exact	Counting	017a4f766075dd08b90e82316342f41df2aedd38
+231	test	mmau05:92fdb380-7cab-48c7-81ea-bb5d5652a374	B	4	0	exact	Multi Speaker Role Mapping	fca6fcda3f6b4f5e51257ca853f1c9c2c597a042
+232	test	mmau05:c15ad761-0973-4d57-97f2-6709ad637548	D	4	0	exact	Phonemic Stress Pattern Analysis	9e7ffb08894b379ef8ead11a1aa4b2f42a4154d1
+233	test	mmau05:004fd9c5-1f2b-4c16-939b-4c75e39c84ba	B	4	0	exact	Emotion State summarisation	4ee20eaaaf0bd063ed6dd99ff67cfaff927aa71e
+234	test	mmau05:3c22a476-7117-432b-890b-b8ebc53b35b0	A	4	0	exact	Emotion State summarisation	dd1989ea7748a1d5b7ae4c870488be0ddea4fce2
+235	test	mmau05:014593c4-11b7-4d6b-9f8c-b14fccbceb42	C	4	0	exact	Dissonant Emotion Interpretation	b4432e3d5cabc471f1cdee0519c80e0969b6f19b
+236	test	mmau05:ee8132fc-6b3f-4e8f-8b1f-79e10420cbcd	B	4	0	exact	Counting	69be381595129732d4c3c50d45afa6f3c6e91867
+237	test	mmau05:0ed9d7c8-3b63-4861-af81-925d4176c059	A	4	1	exact	Emotion State summarisation	928ca66963d500aa3b6a54404f5694dbfe6dfc97
+238	test	mmau05:94588e32-db48-45b7-af24-b50f26bdc6cd	B	4	0	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+239	test	mmau05:e7413501-4cda-4e0b-a56d-6b68a31c2f2e	A	4	0	exact	Dissonant Emotion Interpretation	80ed88e471563e2a3b61ef1a80b36992a1e96349
+240	test	mmau05:6785ccc4-2170-414b-86ac-b01360f369ff	B	4	0	exact	Conversational Fact Retrieval	598ad37fdee4e1d28cd1645a60665f265b828577
+241	test	mmau05:0db9ce05-5204-483b-9318-b0e7735ddb78	A	4	0	exact	Dissonant Emotion Interpretation	bd09b4c444e5a575e90d3fd59265beb27be25b09
+242	test	mmau05:be86c21b-e761-49ef-864a-7b5bbd391db7	B	4	0	exact	Key highlight Extraction	a559e44e947e7d6bbcf224c772d83ab4ce4c47cb
+243	test	mmau05:b56354c8-07c0-4b06-9635-0e462b14509e	A	4	0	exact	Multi Speaker Role Mapping	8a6fbb559881aab12894e484fcd1de1378198fa4
+244	test	mmau05:293c7acb-5548-414e-9fc6-7d3db2cc7ec7	A	4	0	exact	Key highlight Extraction	e99fb16e34825f6055246e4ce83a587b0bf05a4a
+245	test	mmau05:8cbc0f29-4cf5-41e6-83ff-abcd70fbd96d	A	4	0	exact	Conversational Fact Retrieval	265bcce6c587c2ca74bc3d87db65b087c13c0077
+246	test	mmau05:972387bf-ab0f-4461-8086-d45332eaa487	B	3	1	exact	Phonemic Stress Pattern Analysis	0dcf248b39c7c552529e728636b83e6805b9c9d1
+247	test	mmau05:2b1577a0-7980-4a66-8491-6748181bd636	C	4	0	exact	Counting	f345b554fc34ccfe046377dde2082c3f96929eaa
+248	test	mmau05:dbad5f70-5533-4357-8bc1-f95b208f536c	A	4	0	exact	Phonemic Stress Pattern Analysis	60b4d3a4722638577d0a503042bca30b9402688a
+249	test	mmau05:4d17b24a-3bd2-4703-aba7-7886c23361a3	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+250	test	mmau05:78f299b4-49f8-4d5b-8b8f-fcd417e49ba4	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+251	test	mmau05:18fd5726-f740-4727-ad12-74a010f381bf	D	4	0	exact	Event-Based Knowledge Retrieval	d18bbc49075140293c1a9cbbad0b084cac1ae807
+252	test	mmau05:b8f25d1a-bdc3-4d2a-b4a3-ffe7e399ba60	A	4	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+253	test	mmau05:c9f57ab1-82d7-40c8-872c-8028218114cc	D	4	0	exact	Dissonant Emotion Interpretation	26087cd590aacc0d8331abfaaa55e87c3690b2ca
+254	test	mmau05:16faf4a0-4fa0-40f2-9e11-fd199684c9a0	A	4	0	exact	Phonemic Stress Pattern Analysis	8fa91232b83d4de6c281081620566a2bb4efb79e
+255	test	mmau05:2246a36e-8464-4c60-b7f1-96dd28898630	B	4	0	exact	Conversational Fact Retrieval	ea2f306326c731601cb6bcc9ef0048befd6e6c65
+256	test	mmau05:b21e5657-6d60-4acc-9b63-40a460a049be	C	4	0	exact	Emotion State summarisation	8f800c00892f971b1d127323c57e18039e952096
+257	test	mmau05:b9655f21-1124-42f1-be76-76d5d04051ef	C	4	0	exact	Phonemic Stress Pattern Analysis	4a1b85e8d4c84c0a0a065fab421fd8e9efbcc241
+258	test	mmau05:1ee237cc-3520-4e79-9644-195a5abc8581	C	4	0	exact	Counting	a85006490ce147e046537484b9eb086776782822
+259	test	mmau05:afd137ca-c12d-457b-a219-977b6460153b	A	4	0	exact	Event-Based Knowledge Retrieval	d6e9cd557a6d49d4fd566934ab151c3a9e6850f4
+260	test	mmau05:30bb0e51-2077-4217-ac2b-a2c7019f35ee	A	2	0	exact	Phonological Sequence Decoding	1c816baf22ff64ecdaba7de1a08130646c798315
+261	test	mmau05:870d0bc9-9ede-4ad4-ba36-b51ad4615874	D	4	0	exact	Conversational Fact Retrieval	eb6f8cfccbf8c7af9cf229fdc92bdaf787fa223d
+262	test	mmau05:23f21925-92f8-417f-834a-f87f354e0b5b	A	3	1	exact	Phonological Sequence Decoding	f7cb9d047add91b719ab585217154c318fd591d3
+263	test	mmau05:f438d934-6156-40c1-9767-9cb4d86a8bae	D	4	0	exact	Counting	a48b6ba4d125ab921f070625e24a7e8406eef1ea
+264	test	mmau05:9419fc2c-1acb-4bdf-8e0f-6ccb7ff029e3	A	4	0	exact	Phonemic Stress Pattern Analysis	ecc155df31f4a097e1e41a56721f252620604a56
+265	test	mmau05:a8c17404-365a-4ee8-831c-23d911c80bbf	C	4	0	exact	Counting	017a4f766075dd08b90e82316342f41df2aedd38
+266	test	mmau05:18234671-43b7-4be3-b369-be5b4b522d27	C	4	0	exact	Conversational Fact Retrieval	6a0147297201627bb038e5f5c01d51bd0a510bca
+267	test	mmau05:fe2964fb-2aad-4a54-b82d-77e2b1f161d9	D	4	0	exact	Event-Based Knowledge Retrieval	a603f35ee62d6e5a5d67aa849163af51d5cb2272
+268	test	mmau05:78c2cba3-44a8-4001-869c-960b71eed932	C	4	0	exact	Emotion Flip Detection	b4362317b168767f2f7851395156c99a1f6d7288
+269	test	mmau05:f1000146-fbae-4522-8dec-0ed38f86f920	B	4	0	exact	Counting	24856e6c1dd2fe8567c8cddbb6f290040410ac2d

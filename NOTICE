@@ -1,0 +1,26 @@
+Triage: Audio Token Attention Is Predictable Before the Language Model Runs
+
+This repository is licensed under the MIT License (LICENSE), except for the files below.
+
+lib/english_normalizer.py
+  Whisper's English text normaliser as distributed with Hugging Face Transformers, with one change marked
+  in the file. Copyright 2022 The OpenAI team and The HuggingFace Team. Apache License, Version 2.0
+  (lib/APACHE-2.0.txt).
+
+baselines/hr_cfg/, experiments/overlay/hr_cfg/ and experiments/overlay_xarch/hr_cfg/
+  HeadRouter's head profiles for Qwen2.5-Omni-3B (He et al., ACM MM 2026), byte-identical to
+  configs/qwen2_5_omni_3b/ of https://github.com/DabDans/HeadRouter. Apache License, Version 2.0
+  (lib/APACHE-2.0.txt).
+
+priors/qwen2_5_omni_3b.npy
+  Fitted to the attention of Qwen2.5-Omni-3B and provided under that model's Qwen RESEARCH LICENSE
+  AGREEMENT (priors/QWEN_RESEARCH_LICENSE.txt), which allows research and evaluation use only.
+  Built with Qwen.
+  Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+longaudio/natural/data/
+  Manifests of the natural long recordings. Their questions and article texts come from QuALITY
+  (Pang et al., 2022) and keep its CC BY 4.0 license. The recordings they index are LibriVox narrations,
+  which are in the public domain.
+
+The models and benchmarks this code runs on keep their own licenses.

@@ -1,0 +1,1623 @@
+{
+  "bench": "F_fl3",
+  "R1_GRID": [
+    1.0,
+    0.95,
+    0.9,
+    0.85,
+    0.8,
+    0.7
+  ],
+  "R2_GRID": [
+    0.95,
+    0.9,
+    0.85,
+    0.8,
+    0.75,
+    0.7,
+    0.65,
+    0.5
+  ],
+  "cal": {
+    "full_wer": 0.12010749923974791,
+    "n": 50,
+    "hyps": [
+      {
+        "ref": "oliver sacks in his paper the president's speech indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately",
+        "full_hyp": "Oliver Sacks in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+        "cells": {
+          "1.0,0.95": "Oliver Sacks in his paper The President's Speech indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.9": "Oliver Sacks in his paper \"The President's Speech\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.85": "Oliver Sacks in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.8": "Oliver Sacks in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.75": "Oliver Sacks in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.7": "Oliver Sacks in his paper, The President's Speech, indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.65": "Oliver Sacks in his paper \"The President's Speech\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately.",
+          "1.0,0.5": "Oliver Sacks in his paper \"The President's Speech\" indicated how people who are unable to understand speech because of brain damage are nevertheless able to assess sincerity accurately. If you want to know more about this topic, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "goats seem to have been first domesticated roughly 10,000 years ago in the zagros mountains of iran",
+        "full_hyp": "Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.",
+        "cells": {
+          "1.0,0.95": "Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.",
+          "1.0,0.9": "Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.",
+          "1.0,0.85": "The audio says: \"Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.\"",
+          "1.0,0.8": "The audio says: \"Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.\"",
+          "1.0,0.75": "Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.",
+          "1.0,0.7": "Gods seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.",
+          "1.0,0.65": "Goats seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran.",
+          "1.0,0.5": "Gods seem to have been first domesticated roughly 10\uff0c 000 years ago in the Zagros Mountains of Iran."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans",
+        "full_hyp": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans.",
+        "cells": {
+          "1.0,0.95": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans.",
+          "1.0,0.9": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans.",
+          "1.0,0.85": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans.",
+          "1.0,0.8": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans.",
+          "1.0,0.75": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect travel plans. If you have any other questions about travel or weather, feel free to ask.",
+          "1.0,0.7": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect travel plans. If you have any other questions about travel or weather, feel free to ask.",
+          "1.0,0.65": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect travel plans. If you have any other questions about travel or weather, feel free to ask.",
+          "1.0,0.5": "Travelers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect travel plans. If you have any other questions about travel or weather, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "during this period of european history the catholic church which had become rich and powerful came under scrutiny",
+        "full_hyp": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+        "cells": {
+          "1.0,0.95": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.9": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.85": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.8": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.75": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny.",
+          "1.0,0.7": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny. If you want to know more about this period or the Catholic Church during that time, feel free to ask.",
+          "1.0,0.65": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny. If you want to know more about this period or the Catholic Church during that time, feel free to ask.",
+          "1.0,0.5": "During this period of European history, the Catholic Church, which had become rich and powerful, came under scrutiny. If you want to know more about this period or the Catholic Church during that time, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "as knowledge of greek declined the west found itself cut off from its greek philosophical and scientific roots",
+        "full_hyp": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+        "cells": {
+          "1.0,0.95": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.9": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.85": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.8": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.75": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.7": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.65": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots.",
+          "1.0,0.5": "As knowledge of Greek declined, the West found itself cut off from its Greek philosophical and scientific roots."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "last week meti announced that apple had informed it of 34 additional overheating incidents which the company called non-serious",
+        "full_hyp": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious.",
+        "cells": {
+          "1.0,0.95": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious.",
+          "1.0,0.9": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.85": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.8": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.75": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.7": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.65": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non - serious. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.5": "Last week, M - Medi announced that Apple had informed it of 34 additional overheating incidents to the company. Non - serious."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "vatican city's population is around 800 it is the smallest independent country in the world and the country with the lowest population",
+        "full_hyp": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+        "cells": {
+          "1.0,0.95": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.9": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.85": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.8": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.75": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.7": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.65": "Vatican City population is around 800. It is the smallest independent country in the world and the population.",
+          "1.0,0.5": "Vatican City population is around 800. It is the smallest independent country in the world and the population."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "mrs kirchner announced her intention to run for president at the argentine theatre the same location she used to start her 2005 campaign for the senate as member of the buenos aires province delegation",
+        "full_hyp": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+        "cells": {
+          "1.0,0.95": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.9": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.85": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.8": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.75": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.7": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.65": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation.",
+          "1.0,0.5": "Mrs. Kirchner announced her intention to run for president at the Argentine Theater, the same location she used to start her 2005 campaign for the Senate as a member of the Buenos Aires Province delegation."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the hot chocolate is up to belgian standards fruit juices are pricey but excellent",
+        "full_hyp": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+        "cells": {
+          "1.0,0.95": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.9": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.85": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.8": "The hot chocolate is up to Belgian standards. Fruit juices are pricey but excellent.",
+          "1.0,0.75": "The hot chocolate is up to Belgian standards. Fruits are pricey but excellent.",
+          "1.0,0.7": "The hot chocolate is up to Belgian standards. Fruits are pricey but excellent.",
+          "1.0,0.65": "The hot chocolate is up to Belgian standards. Fruits are pricey but excellent.",
+          "1.0,0.5": "The hot chocolate is up to Belgian standards. The prices are pricey but excellent."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the harbor was the site of an infamous naval standoff in 1889 when seven ships from germany the us and britain refused to leave the harbor",
+        "full_hyp": "The harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+        "cells": {
+          "1.0,0.95": "The harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.9": "A harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany\uff0c the US and Britain refused to leave the harbor.",
+          "1.0,0.85": "A harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany\uff0c the US and Britain refused to leave the harbor.",
+          "1.0,0.8": "A harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.75": "A harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany\uff0c the US and Britain refused to leave the harbor.",
+          "1.0,0.7": "A harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.65": "A harbor was the site of an infamous naval standoff in 1889 when seven ships from Germany, the US, and Britain refused to leave the harbor.",
+          "1.0,0.5": "A harbor was the site of an infamous naval standoff in 1889 when ships from Germany, the US, and Britain refused to leave the harbor."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "built by the egyptians in the third century bce the great pyramid is one of many large pyramid structures built to honor dead pharaoh",
+        "full_hyp": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs.",
+        "cells": {
+          "1.0,0.95": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs.",
+          "1.0,0.9": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs.",
+          "1.0,0.85": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs. If you want to know more about the Great Pyramid or other pyramids, feel free to ask.",
+          "1.0,0.8": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs. If you want to know more about the Great Pyramid or other pyramid structures, feel free to ask.",
+          "1.0,0.75": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs. If you want to know more about the Great Pyramid or other pyramid structures, feel free to ask.",
+          "1.0,0.7": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs. If you want to know more about the Great Pyramid or other pyramid structures, feel free to ask.",
+          "1.0,0.65": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs. If you want to know more about the Great Pyramid or other pyramid structures, feel free to ask.",
+          "1.0,0.5": "The Great Pyramid was built by the Egyptians in the third century BCE. It's one of many large pyramid structures built to honor dead pharaohs. If you want to know more about the Great Pyramid or other pyramids, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "a civilization is a singular culture shared by a significant large group of people who live and work co-operatively a society",
+        "full_hyp": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively as a society.",
+        "cells": {
+          "1.0,0.95": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively as a society.",
+          "1.0,0.9": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively in a society.",
+          "1.0,0.85": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively.",
+          "1.0,0.8": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively.",
+          "1.0,0.75": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively as a society.",
+          "1.0,0.7": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively as a society.",
+          "1.0,0.65": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively as a society.",
+          "1.0,0.5": "A civilization is a singular culture shared by a significant large group of people who live and work cooperatively."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "to the north and within easy reach is the romantic and fascinating town of sintra and which was made famous to foreigners after a glowing account of its splendours recorded by lord byron",
+        "full_hyp": "To the north and within easy reach is the romantic and fascinating town of Sintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+        "cells": {
+          "1.0,0.95": "To the north and within easy reach is the romantic and fascinating town of Sintra, in which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.9": "To the north and within easy reach is the romantic and fascinating town of Sintra, and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.85": "To the north and within easy reach is the romantic and fascinating town of Sintra, in which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.8": "To the north and within easy reach is the romantic and fascinating town of Sintra\uff0c in which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.75": "To the north and within easy reach is the romantic and fascinating town of Sintra, in which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.7": "To the north and within easy reach is the romantic and fascinating town of Sintra, and was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.65": "To the north and within easy reach is the romantic and fascinating town of Sintra, and was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+          "1.0,0.5": "To the north and within easy reach is the romantic and fascinating town of Sintra, and it was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "lion prides act much like packs of wolves or dogs animals surprisingly similar to lions but not other big cats in behavior and also very deadly to their prey",
+        "full_hyp": "Lion prides act much like packs of wolves or dogs. Animals surprisingly similar to lions but not other big cats in behavior and also very deadly to their prey.",
+        "cells": {
+          "1.0,0.95": "Lion prides act much like packs of wolves or dogs. Animals surprisingly similar to lions but not other big cats in behavior and also very deadly to their prey.",
+          "1.0,0.9": "Lion prides act much like packs of wolves or dogs. Animals surprisingly similar to lions but not other big cats in behavior and also very deadly to their prey.",
+          "1.0,0.85": "Lion prides act much like packs of wolves or dogs. Animals surprisingly similar to lions but not other big cats in behavior and also very deadly to their prey.",
+          "1.0,0.8": "Lion prides act much like packs of wolves or dogs. Animals so surprisingly similar to lions but not other big cats in behavior and also very deadly to prey.",
+          "1.0,0.75": "Lion prides act much like packs of wolves or dogs. Animals so surprisingly similar to lions, but not other big cats in behavior and also very deadly to prey.",
+          "1.0,0.7": "Lion prides act much like packs of wolves or dogs. Animals that are surprisingly similar to lions but not other big cats in behavior and are very deadly to their prey.",
+          "1.0,0.65": "Lion prides act much like packs of wolves or dogs. Animals that are surprisingly similar to lions but not other big cats in behavior and are very deadly to their prey.",
+          "1.0,0.5": "Lion prides act much like packs of wolves or dogs. Animals that are surprisingly similar to lions, but not other big cats. And they're very deadly to their prey. If you want to know more about lions or other big cats, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "scientists hope to understand how planets form especially how the earth formed since comets collided with the earth long ago",
+        "full_hyp": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago.",
+        "cells": {
+          "1.0,0.95": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, like what kind of comets might have hit Earth, feel free to ask.",
+          "1.0,0.9": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, like what kind of research they're doing, feel free to ask.",
+          "1.0,0.85": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, like what kind of research they're doing, feel free to ask.",
+          "1.0,0.8": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, like what kind of research they're doing, feel free to ask.",
+          "1.0,0.75": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, like what specific research they're doing, feel free to ask.",
+          "1.0,0.7": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, feel free to ask me.",
+          "1.0,0.65": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you want to know more about this, feel free to ask me.",
+          "1.0,0.5": "Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago. If you have any thoughts on this or want to discuss more about it, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions",
+        "full_hyp": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+        "cells": {
+          "1.0,0.95": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.9": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.85": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.8": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions.",
+          "1.0,0.75": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions. If you have any other questions about telescopes or anything else, feel free to ask.",
+          "1.0,0.7": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions. If you want to know more about these telescopes, like how they work or what they can see, feel free to ask.",
+          "1.0,0.65": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions. If you want to know more about these telescopes, like how they work or what they can see, feel free to ask.",
+          "1.0,0.5": "Most modern research telescopes are enormous facilities in remote areas with favorable atmospheric conditions. If you have any other questions about telescopes or anything else, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "if you have watched the movie national treasure you may think a treasure map was written on the back of the declaration of independence",
+        "full_hyp": "No, that's not true. The treasure map in the movie \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what other movies have you seen that you think are interesting?",
+        "cells": {
+          "1.0,0.95": "No, that's not true. The treasure map in the movie \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what other movies have you seen that you think are interesting?",
+          "1.0,0.9": "No, that's not true. The treasure map in the movie \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what other movies have you seen that you think are interesting?",
+          "1.0,0.85": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what else do you want to know about the movie?",
+          "1.0,0.8": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what other movies do you like?",
+          "1.0,0.75": "No, that's not true. The Declaration of Independence was written on the back of a parchment, not a treasure map. So, what else do you think about the movie?",
+          "1.0,0.7": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what other movies do you like?",
+          "1.0,0.65": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what other movies do you like?",
+          "1.0,0.5": "No, I haven't watched that movie. But if you're thinking about a treasure map on the back of the Declaration of Independence, that's not true. The Declaration of Independence is a document that declares independence from British rule, not a treasure map. So, what else do you think about that movie?"
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+        "full_hyp": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 km, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+        "cells": {
+          "1.0,0.95": "The Sundarbans are the largest littoral mangrove belt in the world stretching 80 km, 50 miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.9": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 km, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.85": "The Sundarbans are the largest littoral mangrove belt in the world stretching 80 km, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.8": "The Sundarbans are the largest littoral mangrove belt in the world stretching 80 km, 50 miles into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.75": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.7": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.65": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast. If you want to know more about the Sundarbans, like what kind of animals live there or how it's protected, feel free to ask.",
+          "1.0,0.5": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast. If you want to know more about the Sundarbans, like what kind of animals live there or how it's protected, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "generally speaking two behaviors can emerge as managers begin to lead their former peers. one end of the spectrum is trying to remain  one of the guys\u201d or gals",
+        "full_hyp": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+        "cells": {
+          "1.0,0.95": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.9": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.85": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.8": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.75": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.7": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.65": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+          "1.0,0.5": "Generally speaking\uff0c two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "hydrogen ions are protons that had their electrons stripped off them since hydrogen atoms consist of one proton and one electron",
+        "full_hyp": "Hydrogen ions are protons that have their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+        "cells": {
+          "1.0,0.95": "Hydrogen ions are protons that have their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.9": "Hydrogen ions are protons that have their electrons stripped off them, since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.85": "Hydrogen ions are protons that have their electrons stripped off them. Since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.8": "\u6c22\u79bb\u5b50\u662f\u5931\u53bb\u4e86\u7535\u5b50\u7684\u8d28\u5b50\u3002\u56e0\u4e3a\u6c22\u539f\u5b50\u7531\u4e00\u4e2a\u8d28\u5b50\u548c\u4e00\u4e2a\u7535\u5b50\u7ec4\u6210\u3002\u5982\u679c\u8fd8\u6709\u5173\u4e8e\u5316\u5b66\u65b9\u9762\u7684\u95ee\u9898\uff0c\u6b22\u8fce\u968f\u65f6\u95ee\u6211\u3002",
+          "1.0,0.75": "\u6c22\u79bb\u5b50\u662f\u6c22\u539f\u5b50\u5931\u53bb\u7535\u5b50\u540e\u5f62\u6210\u7684\u5e26\u6b63\u7535\u7684\u7c92\u5b50\u3002\u6c22\u539f\u5b50\u7531\u4e00\u4e2a\u8d28\u5b50\u548c\u4e00\u4e2a\u7535\u5b50\u7ec4\u6210\u3002\u5982\u679c\u8fd8\u6709\u5173\u4e8e\u5316\u5b66\u65b9\u9762\u7684\u95ee\u9898\uff0c\u6b22\u8fce\u968f\u65f6\u95ee\u6211\u3002",
+          "1.0,0.7": "\u6c22\u79bb\u5b50\u5c31\u662f\u6c22\u539f\u5b50\u5931\u53bb\u7535\u5b50\u540e\u5f62\u6210\u7684\uff0c\u56e0\u4e3a\u6c22\u539f\u5b50\u7531\u4e00\u4e2a\u8d28\u5b50\u548c\u4e00\u4e2a\u7535\u5b50\u7ec4\u6210\u3002\u5982\u679c\u8fd8\u6709\u5565\u7591\u95ee\uff0c\u4f60\u53ef\u4ee5\u518d\u95ee\u6211\u54e6\u3002",
+          "1.0,0.65": "Hydrogen ions are protons that have their electrons stripped off. Since hydrogen atoms consist of one proton and one electron.",
+          "1.0,0.5": "Hydrogen ions are protons that have their electrons stripped off, since hydrogen atoms consist of one proton and one electron. If you have any other questions about this or anything else, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+        "full_hyp": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 km, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+        "cells": {
+          "1.0,0.95": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.9": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.85": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.8": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.75": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.7": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.65": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast.",
+          "1.0,0.5": "The Sundarbans are the largest littoral mangrove belt in the world, stretching 80 kilometers, 50 miles, into the Bangladeshi and Indian hinterland from the coast. If you want to know more about the Sundarbans, like what kind of animals live there or how it's protected, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "throughout 1960s brzezinski worked for john f kennedy as his advisor and then the lyndon b johnson administration",
+        "full_hyp": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration.",
+        "cells": {
+          "1.0,0.95": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration.",
+          "1.0,0.9": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration.",
+          "1.0,0.85": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration.",
+          "1.0,0.8": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration.",
+          "1.0,0.75": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his adviser and then the Lyndon B. Johnson administration.",
+          "1.0,0.7": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his advisor and then the Lyndon B. Johnson administration.",
+          "1.0,0.65": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his adviser and then the Lyndon B. Johnson administration. If you want to know more about Brzezinski or these administrations, feel free to ask.",
+          "1.0,0.5": "Throughout the 1960s, Brzezinski worked for John F. Kennedy as his adviser and then the Lyndon B. Johnson administration. If you want to know more about Brzezinski or the administrations he worked for, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same-sex marriage",
+        "full_hyp": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+        "cells": {
+          "1.0,0.95": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.9": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.85": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.8": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.75": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.7": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.65": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.5": "Cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same - sex marriage."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the ruling party south west africa people's organisation swapo also retained a majority in the parliamentary elections",
+        "full_hyp": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you have any other thoughts or questions about this, feel free to let me know.",
+        "cells": {
+          "1.0,0.95": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.9": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.85": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.8": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.75": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.7": "The ruling party in South - West Africa, the People's Organization, also retained a majority in the parliamentary elections. If you want to know more about this election or the People's Organization, feel free to ask.",
+          "1.0,0.65": "The ruling party in South - West Africa People's Organization also retained a majority in the parliamentary elections. If you want to know more about this, like how they won or what their policies are, feel free to ask.",
+          "1.0,0.5": "The ruling party in South - West Africa People's Organization also retained a majority in the parliamentary elections. If you want to know more about this election or the party, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "nothing can be seen other than the clear beautiful sky above and the many surrounding mountains very little of this world can be seen or heard from inside the cave",
+        "full_hyp": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+        "cells": {
+          "1.0,0.95": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.9": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.85": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.8": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.75": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.7": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from inside the cave.",
+          "1.0,0.65": "Nothing can be seen other than the clear beautiful sky above and the many surrounding mountains. Very little of this world can be seen or heard from the cave.",
+          "1.0,0.5": "Nothing can be seen other than the clear beautiful sky above and the surrounding mountains. Very little of this world can be seen or heard from the cave."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "first most riders wear riding boots with a heel and a smooth quite narrow sole",
+        "full_hyp": "First, most riders wearing riding boots with a heel and a smooth, quite narrow sole.",
+        "cells": {
+          "1.0,0.95": "First, most riders wearing riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.9": "First, most riders wearing riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.85": "First, most riders wearing riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.8": "First, most riders wearing riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.75": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.7": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.65": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole.",
+          "1.0,0.5": "First, most riders wear riding boots with a heel and a smooth, quite narrow sole."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "since 1966 the sundarbans have been a wildlife sanctuary and it is estimated that there are now 400 royal bengal tigers and about 30,000 spotted deer in the area",
+        "full_hyp": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area.",
+        "cells": {
+          "1.0,0.95": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask me.",
+          "1.0,0.9": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask me.",
+          "1.0,0.85": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask me.",
+          "1.0,0.8": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask.",
+          "1.0,0.75": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask.",
+          "1.0,0.7": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask.",
+          "1.0,0.65": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30\uff0c 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask.",
+          "1.0,0.5": "Since 1966, the Sundarbans have been a wildlife sanctuary and it is estimated there are now 400 Royal Bengal tigers and about 30, 000 spotted deer in the area. If you want to know more about the Sundarbans or wildlife in general, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the plitvice lakes national park is heavily forested mainly with beech spruce and fir trees and features a mixture of alpine and mediterranean vegetation",
+        "full_hyp": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation.",
+        "cells": {
+          "1.0,0.95": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.9": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.85": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.8": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.75": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation.",
+          "1.0,0.7": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation. If you want to know more about this park, like what kind of animals live there or any interesting hiking trails, feel free to ask.",
+          "1.0,0.65": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, and fir trees and features a mixture of alpine and Mediterranean vegetation. If you want to know more about this park, like what kind of animals live there or any interesting hiking trails, feel free to ask.",
+          "1.0,0.5": "The Plitvice Lakes National Park is heavily forested mainly with beech, spruce, fir trees and features a mixture of alpine and Mediterranean vegetation. If you want to know more about this park, like its size or some of the unique things to see there, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "also after the revolution occupations were open to all male applicants allowing the most ambitious and successful to succeed",
+        "full_hyp": "Also after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+        "cells": {
+          "1.0,0.95": "Also after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.9": "Also after the revolution, occupations were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.85": "The revolution opened occupations for all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.8": "The revolution opened occupations for all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.75": "The revolution opened occupations for open - to - all male applicants, allowing the most ambitious and successful to succeed. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.7": "After the revolution, occupations were open to all applicants, allowing the most ambitious and successful to succeed. If you want to know more about this topic, feel free to ask me.",
+          "1.0,0.65": "After the revolution, occupations were open to all applicants, allowing the most ambitious to succeed.",
+          "1.0,0.5": "After the revolution, occupations were open to all male applicants, allowing the most ambitious to succeed."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "these couples may choose to make an adoption plan for their baby",
+        "full_hyp": "These couples may choose to make an adoption plan for their baby.",
+        "cells": {
+          "1.0,0.95": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.9": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.85": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.8": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.75": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.7": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.65": "These couples may choose to make an adoption plan for their baby.",
+          "1.0,0.5": "These couples may choose to make an adoption plan for their baby."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "similarly by having a schengen visa you do not need to apply for visas to each of the schengen member countries separately hence saving time money and paperwork",
+        "full_hyp": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+        "cells": {
+          "1.0,0.95": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+          "1.0,0.9": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+          "1.0,0.85": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+          "1.0,0.8": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+          "1.0,0.75": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money and paperwork.",
+          "1.0,0.7": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+          "1.0,0.65": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and paperwork.",
+          "1.0,0.5": "Similarly\uff0c by having a Schengen visa\uff0c you do not need to apply for visas to each of the Schengen member countries separately\uff0c hence saving time\uff0c money and work."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "everything in the universe is made of matter all matter is made of tiny particles called atoms",
+        "full_hyp": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+        "cells": {
+          "1.0,0.95": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.9": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.85": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.8": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.75": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.7": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.65": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms.",
+          "1.0,0.5": "Everything in the universe is made of matter. All matter is made of tiny particles called atoms."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the moisture on your hands will react with the outer layers which will feel funny and form a sort of shell",
+        "full_hyp": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+        "cells": {
+          "1.0,0.95": "The moisture on your hands will react with the air layers, which will feel funny and form a sort of shell.",
+          "1.0,0.9": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.85": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.8": "The moisture on your hands will react with the air layers, which will feel funny and form a sort of shell.",
+          "1.0,0.75": "The moisture on your hands will react with the air layers, which will feel funny and form a sort of shell.",
+          "1.0,0.7": "The moisture on your hands will react with the air layers, which will feel funny and form a sort of shell.",
+          "1.0,0.65": "The moisture on your hands will react with the air layers, which will feel funny and form a sort of shell.",
+          "1.0,0.5": "The moisture on your hands will react with the air layers, which will feel funny and form a sort of shell."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "only mutations in germ-line cells can be passed on to children while mutations elsewhere can cause cell-death or cancer",
+        "full_hyp": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+        "cells": {
+          "1.0,0.95": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.9": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.85": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.8": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.75": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.7": "Only mutations in germ - line cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.65": "Only mutations in germline cells can be passed on to children, while mutations elsewhere can cause cell death or cancer.",
+          "1.0,0.5": "Only mutations in germline cells can be passed on to children, while mutations elsewhere can cause cell death or cancer."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the governor's office said nineteen of the injured were police officers",
+        "full_hyp": "The governor's office said 19 of the injured were police officers.",
+        "cells": {
+          "1.0,0.95": "The governors office said 19 of the injured were police officers.",
+          "1.0,0.9": "The governor's office said 19 of the injured were police officers.",
+          "1.0,0.85": "The governor's office said 19 of the injured were police officers.",
+          "1.0,0.8": "The governor's office said 19 of the injured were police officers.",
+          "1.0,0.75": "The governor's office said 19 of the injured were police officers.",
+          "1.0,0.7": "The governor's office said 19 of the injured were police officers.",
+          "1.0,0.65": "The governor's office said 19 of the injured were police officers.",
+          "1.0,0.5": "The governor's office said 19 of the injured were police officers."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "in its early days the show was featured solely at the long-running internet radio site toginet radio a site focused on talk radio",
+        "full_hyp": "In its early days, the show was featured solely at the long - running Internet radio site TokeNet Radio, a site focused on talk radio.",
+        "cells": {
+          "1.0,0.95": "In its early days\uff0c the show was featured solely at the long - running Internet radio site TokeNet Radio\uff0c a site focused on talk radio.",
+          "1.0,0.9": "In its early days, the show was featured solely at the long - running Internet radio site TokeNet Radio, a site focused on talk radio.",
+          "1.0,0.85": "In its early days\uff0c the show was featured solely at the long - running Internet radio site TokeNet Radio\uff0c a site focused on talk radio.",
+          "1.0,0.8": "In its early days, the show was featured solely at the long - running Internet radio site TokeNet Radio, a site focused on talk radio.",
+          "1.0,0.75": "In its early days\uff0c the show was featured solely at the long - running Internet radio site TokeNet Radio\uff0c a site focused on talk radio.",
+          "1.0,0.7": "In its early days\uff0c the show was featured solely at the long - running Internet radio site TokeNet Radio\uff0c a site focused on talk.",
+          "1.0,0.65": "In its early days, the show was featured solely at the long - running Internet radio site TokeNet Radio, a site focused on talk.",
+          "1.0,0.5": "The show was featured solely at the long - running Internet radio site Toke! Radio, a site focused on talk."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the giza plateau or giza necropolis in the egyptian valley of the dead contains several pyramids of which the great pyramid is the largest several small tombs several temples and the great sphinx",
+        "full_hyp": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples, and the Great Sphinx.",
+        "cells": {
+          "1.0,0.95": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples, and the Great Sphinx.",
+          "1.0,0.9": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples in the Great Sphinx.",
+          "1.0,0.85": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples in the Great Sphinx.",
+          "1.0,0.8": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples in the Great Sphinx.",
+          "1.0,0.75": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples in the Great Sphinx.",
+          "1.0,0.7": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples in the Great Sphinx.",
+          "1.0,0.65": "The Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead contains several pyramids, of which the Great Pyramid is the largest. Several tombs, several temples in the Great Sphinx.",
+          "1.0,0.5": "The Great Pyramid is the largest of the pyramids in the Giza Plateau or Giza Necropolis in the Egyptian Valley of the Dead. There are also several tombs and temples there. If you want to know more about the Giza Plateau, like how it was built or something, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "usa gymnastics and the usoc have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe positive and empowered environment",
+        "full_hyp": "USA Gymnastics and the USOC have the same goal. Making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+        "cells": {
+          "1.0,0.95": "The audio you provided is empty. There is no content to transcribe. If you have any other questions or need help with something else, feel free to let me know.",
+          "1.0,0.9": "USA Gymnastics and the USOC have the same goal. Making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.85": "USA Gymnastics and the USOC have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.8": "USA Gymnastics and the USOC have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.75": "USA Gymnastics and the USOC have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.7": "USA Gymnastics and the USOC have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive and empowered environment.",
+          "1.0,0.65": "USA Gymnastics and the USOC have the same goal, making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+          "1.0,0.5": "USA Gymnastics and the USOC have the same goal, making the sport of gymnastics as safe as possible for athletes to follow their dreams in a safe, positive environment. If you have any other thoughts or questions about this, feel free to share."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "ms is a disease that affects the central nervous system which is made up of the brain the spinal cord and the optic nerve",
+        "full_hyp": "Multiple Sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+        "cells": {
+          "1.0,0.95": "Multiple Sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.9": "Multiple Sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.85": "Multiple Sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.8": "Multiple Sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.75": "Multiple sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.7": "Multiple sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.65": "Multiple Sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask.",
+          "1.0,0.5": "Multiple sclerosis, MS, is a disease that affects the central nervous system, which consists of the brain, the spinal cord, and the optic nerve. If you want to know more about MS, like its symptoms or treatments, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "sharing a field trip virtually is also a great way to reflect a on a trip and share experiences with future classes",
+        "full_hyp": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+        "cells": {
+          "1.0,0.95": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.9": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.85": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.8": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.75": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.7": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.65": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes.",
+          "1.0,0.5": "Sharing a field trip virtually is also a great way to reflect on a trip and share experiences with future classes."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "everyone participates in society and uses transportation systems almost everyone complains about transportation systems",
+        "full_hyp": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+        "cells": {
+          "1.0,0.95": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.9": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.85": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.8": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.75": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.7": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.65": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems.",
+          "1.0,0.5": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "muhammad was deeply interested in matters beyond this mundane life. he used to frequent a cave that became known as  hira\u2018\u201d on the mountain of  noor\u201d light for contemplation",
+        "full_hyp": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour light for contemplation.",
+        "cells": {
+          "1.0,0.95": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour for contemplation.",
+          "1.0,0.9": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour light for contemplation.",
+          "1.0,0.85": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour for contemplation.",
+          "1.0,0.8": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour. Light for contemplation.",
+          "1.0,0.75": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour, light, for contemplation.",
+          "1.0,0.7": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour, light, for contemplation.",
+          "1.0,0.65": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour. Light for contemplation.",
+          "1.0,0.5": "Mohammed was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as Hira on the mountain of Nour. Light for contemplation. If you want to know more about this, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "on some routes the larger companies have their own planes but for other routes and smaller firms there was a problem",
+        "full_hyp": "On some routes, the larger companies have their own planes, but for other routes, and smaller firms, there was a problem.",
+        "cells": {
+          "1.0,0.95": "On some routes, the larger companies have their own planes, but for other routes, and smaller firms, there was a problem.",
+          "1.0,0.9": "On some routes, the larger companies have their own planes, but for other routes, and smaller firms, there was a problem.",
+          "1.0,0.85": "The larger companies have their own planes on some routes, but for other routes, smaller firms have a problem.",
+          "1.0,0.8": "The larger companies have their own planes on some routes, but for other routes, smaller firms have a problem.",
+          "1.0,0.75": "The larger companies have their own planes on some routes, but for other routes, smaller firms have a problem.",
+          "1.0,0.7": "The larger companies have their own planes on some routes, but for other routes and smaller firms, there was a problem.",
+          "1.0,0.65": "The larger companies have their own planes on some routes, but for other routes, smaller firms have a problem.",
+          "1.0,0.5": "The larger companies have their own planes for some routes, but for other routes, smaller firms have a problem. If you want to know more about this situation, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the parade of buildings that make the hong kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of victoria harbour",
+        "full_hyp": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+        "cells": {
+          "1.0,0.95": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.9": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.85": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.8": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.75": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.7": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.65": "The parade of buildings that make the Hong Kong skyline has been likened to a glittering bar chart that is made apparent by the presence of the waters of Victoria Harbour.",
+          "1.0,0.5": "The parade of buildings that make the Hong Kong skyline has been lit into a glittering chart that is apparent by the presence of the waters of Victoria Harbour."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the aspect ratio of this format dividing by twelve to obtain the simplest whole-number ratio is therefore said to be 3:2",
+        "full_hyp": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+        "cells": {
+          "1.0,0.95": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+          "1.0,0.9": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+          "1.0,0.85": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2. If you have any other questions about this or anything else, feel free to ask.",
+          "1.0,0.8": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+          "1.0,0.75": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+          "1.0,0.7": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2. If you have any other questions about this or anything else, feel free to ask.",
+          "1.0,0.65": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2. If you have any other questions about this or anything else, feel free to ask.",
+          "1.0,0.5": "The aspect ratio of this format, when divided by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2. If you have any other questions about this or anything else, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the age where the events took place is commonly referred as the high middle ages the period of european history in the 11th 12th and 13th centuries ad 1000\u20131300",
+        "full_hyp": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1000 to 1300.",
+        "cells": {
+          "1.0,0.95": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1000 to 1300.",
+          "1.0,0.9": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1000 to 1300.",
+          "1.0,0.85": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1000 to 1300.",
+          "1.0,0.8": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1000 to 1300. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.75": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 1000 to 1300. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.7": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 1000 to 1300.",
+          "1.0,0.65": "The age where the events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1300.",
+          "1.0,0.5": "The age where events took place is commonly referred as the High Middle Ages. The period of European history in the 11th, 12th, and 13th centuries AD, 100 or 1300. If you want to know more about this period, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "it states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally see example",
+        "full_hyp": "The audio doesn't contain any speech.",
+        "cells": {
+          "1.0,0.95": "The most effective place for the main subject is at the intersection of lines dividing the image into thirds, vertically and horizontally. See example.",
+          "1.0,0.9": "The most effective place for the main subject is at the intersection of lines dividing the image into thirds, vertically and horizontally. See example.",
+          "1.0,0.85": "The audio says: 'it stays that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally see example.'",
+          "1.0,0.8": "The audio doesn't contain any speech.",
+          "1.0,0.75": "The most effective place for the main subject is at the intersection of lines dividing the image into thirds, vertically and horizontally.",
+          "1.0,0.7": "No, that's not always the case. The most effective place for the main subject can vary depending on the composition, the message you want to convey, and the style of the image. Sometimes it can be off-center, or even in a corner. For example, in a portrait, the main subject might be in the center, but in a landscape, it could be off to one side. So, it's not just about",
+          "1.0,0.65": "The most effective place for the main subject is at the intersection of lines dividing the image into four parts vertically and horizontally. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.5": "No, it's not always the case. The most effective place for the main subject can vary depending on the composition, the message you want to convey, and the style of the image. Sometimes it can be off - center, or even at the bottom or top of the image. So, it's not just the intersection of the lines dividing the image vertically and horizontally. If you want to know more about image composition, feel free"
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "cuomo 53 began his governorship earlier this year and signed a bill last month legalizing same-sex marriage",
+        "full_hyp": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+        "cells": {
+          "1.0,0.95": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.9": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.85": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.8": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.75": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.7": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.65": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage.",
+          "1.0,0.5": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same - sex marriage."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "it may also be beneficial for one to buy a wild card which provides entry to either selections of parks in south africa or all of the south african national parks",
+        "full_hyp": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+        "cells": {
+          "1.0,0.95": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.9": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.85": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.8": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.75": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.7": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African national parks.",
+          "1.0,0.65": "It may also be beneficial for one to buy a wildcard which provides entry to either selections of parks in South Africa or all of the South African parks.",
+          "1.0,0.5": "It may also be beneficial for one to buy a wildcard which provides entry to either all of South Africa's parks or all of the South African parks."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the same month saw another airliner overrun a runway at mashhad and strike a wall killing seventeen",
+        "full_hyp": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+        "cells": {
+          "1.0,0.95": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+          "1.0,0.9": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+          "1.0,0.85": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+          "1.0,0.8": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+          "1.0,0.75": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+          "1.0,0.7": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17.",
+          "1.0,0.65": "The same month saw another airliner overrun a runway at Machad and strike a wall, killing 17. If you have any other related questions or want to talk about something else, feel free to let me know.",
+          "1.0,0.5": "The month saw another airliner overrun a runway at Machad and strike a wall, killing 17."
+        },
+        "lang": "en_us"
+      }
+    ],
+    "sc": {
+      "1.0,0.95": 0.0846740050804403,
+      "1.0,0.9": 0.07366638441998306,
+      "1.0,0.85": 0.13293818797629128,
+      "1.0,0.8": 0.12870448772226925,
+      "1.0,0.75": 0.1947502116850127,
+      "1.0,0.7": 0.26672311600338694,
+      "1.0,0.65": 0.26926333615580017,
+      "1.0,0.5": 0.45893310753598643,
+      "0.95,0.95": 0.12785774767146485,
+      "0.95,0.9": 0.07027942421676546,
+      "0.95,0.85": 0.12447078746824725,
+      "0.95,0.75": 0.16172734970364097,
+      "0.9,0.9": 0.14394580863674852,
+      "0.9,0.85": 0.15410668924640136,
+      "0.9,0.75": 0.1668077900084674,
+      "0.85,0.85": 0.14733276883996613,
+      "0.85,0.75": 0.16088060965283657,
+      "0.8,0.75": 0.13463166807790009
+    },
+    "gold": {
+      "1.0,0.95": 0.16928446771378708,
+      "1.0,0.9": 0.15357766143106458,
+      "1.0,0.85": 0.19982547993019198,
+      "1.0,0.8": 0.23647469458987783,
+      "1.0,0.75": 0.24956369982547993,
+      "1.0,0.7": 0.33507853403141363,
+      "1.0,0.65": 0.3333333333333333,
+      "1.0,0.5": 0.5113438045375218,
+      "0.95,0.95": 0.21029668411867364,
+      "0.95,0.9": 0.12216404886561955,
+      "0.95,0.85": 0.1893542757417103,
+      "0.95,0.75": 0.24781849912739964,
+      "0.9,0.9": 0.16055846422338568,
+      "0.9,0.85": 0.22251308900523561,
+      "0.9,0.75": 0.25218150087260033,
+      "0.85,0.85": 0.18673647469458987,
+      "0.85,0.75": 0.2164048865619546,
+      "0.8,0.75": 0.19633507853403143
+    }
+  },
+  "test": {
+    "full_wer": 0.12068017362157406,
+    "n": 50,
+    "hyps": [
+      {
+        "ref": "mosasaurus was the apex predator of its time so it feared nothing except other mosasaurs",
+        "full_hyp": "Mosa seres was the apex predator of its time so it feared nothing except other Mosa seres.",
+        "cells": {
+          "1.0,0.95": "Mosa seres was the apex predator of its time so it feared nothing except other Mosa seres.",
+          "1.0,0.9": "Mosa seres was the apex predator of its time, so it feared nothing except other Mosa seres.",
+          "1.0,0.85": "Mosa seres was the apex predator of its time, so it feared nothing except other Mosa seres.",
+          "1.0,0.8": "Mosa seres was the apex predator of its time, so it feared nothing except other Mosa seres.",
+          "1.0,0.75": "Mosa seres was the apex predator of its time, so it feared nothing except other Mosa seres.",
+          "1.0,0.7": "Mosa seres was the apex predator of its time, so it feared nothing except other Mosa seres.",
+          "1.0,0.65": "Masa Seres was the apex predator of its time, so it feared nothing except other Masa Seres.",
+          "1.0,0.5": "Mosa Seres was the apex predator of its time, so it feared nothing except other Mosa Seres."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "six hostages including the children and elderly were released early as were the filipino photographers",
+        "full_hyp": "Six hostages, including children and elderly, were released early, as were the Filipino photographers.",
+        "cells": {
+          "1.0,0.95": "Six hostages, including children and elderly, were released early, as were the Filipino photographers.",
+          "1.0,0.9": "Six hostages, including children and elderly, were released early, as were the Filipino photographers.",
+          "1.0,0.85": "Six hostages, including children and the elderly, were released early, as were the Filipino photographers. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.8": "Six hostages, including children and the elderly, were released early, as were the Filipino photographers. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.75": "Six hostages, including children and the elderly, were released early, as were the Filipino photographers.",
+          "1.0,0.7": "Six hostages, including children and elderly, were released early, as were the Filipino photographers.",
+          "1.0,0.65": "Six hostages, including children and elderly, were released early, as were the Filipino photographers.",
+          "1.0,0.5": "Six hostages, including children and elderly, were released, as were the Filipino photographers."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "plants make oxygen which humans breathe and they take in carbon-dioxide which humans exhale that is breathe out",
+        "full_hyp": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale. That is breathe out.",
+        "cells": {
+          "1.0,0.95": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale. That is breathe out.",
+          "1.0,0.9": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale. That is breathe out.",
+          "1.0,0.85": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhal.",
+          "1.0,0.8": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale. That is breathe out. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.75": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale. That is breathe out. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.7": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale. That is breathe out. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.65": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhaled.",
+          "1.0,0.5": "Plants make oxygen which humans breathe and they take in carbon dioxide which humans exhale."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "other subjects on the agenda in bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less-polluting ways",
+        "full_hyp": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways.",
+        "cells": {
+          "1.0,0.95": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways.",
+          "1.0,0.9": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways.",
+          "1.0,0.85": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways. If you want to know more about these topics, feel free to ask me.",
+          "1.0,0.8": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways. If you want to know more about these topics, feel free to ask me.",
+          "1.0,0.75": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways. If you want to know more about these topics, feel free to ask me.",
+          "1.0,0.7": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways. If you want to know more about these topics, feel free to ask me.",
+          "1.0,0.65": "The other subjects on the agenda in Bali include saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways. If you want to know more about these topics, feel free to ask me.",
+          "1.0,0.5": "Saving the world's remaining forests and sharing technologies to help developing nations grow in less polluting ways. If you want to know more about these topics, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the correlation between brain pathology and behaviour supports scientists in their research",
+        "full_hyp": "The correlation between brain pathology and behavior supports scientists in their research.",
+        "cells": {
+          "1.0,0.95": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.9": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.85": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.8": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.75": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.7": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.65": "The correlation between brain pathology and behavior supports scientists in their research.",
+          "1.0,0.5": "The correlation between brain pathology and behavior supports scientists in their research. If you want to know more about how they specifically use this correlation, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the announcement was made after trump had a phone conversation with turkish president recep tayyip erdo\u011fan",
+        "full_hyp": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan.",
+        "cells": {
+          "1.0,0.95": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan.",
+          "1.0,0.9": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan.",
+          "1.0,0.85": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan of Turkey.",
+          "1.0,0.8": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan of Turkey.",
+          "1.0,0.75": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan.",
+          "1.0,0.7": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan.",
+          "1.0,0.65": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan.",
+          "1.0,0.5": "The announcement was made after Trump had a phone conversation with President Recep Tayyip Erdogan."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "similarly by having a schengen visa you do not need to apply for visas to each of the schengen member countries separately hence saving time money and paperwork",
+        "full_hyp": "Similarly, by having a Shenzhen visa, you do not need to apply for visas to each of the Shenzhen member countries separately and saving time, money and paperwork.",
+        "cells": {
+          "1.0,0.95": "Similarly\uff0c by having a Shenzhen visa\uff0c you do not need to apply for visas to each of the Shenzhen member countries separately and saving time\uff0c money and paperwork.",
+          "1.0,0.9": "Similarly\uff0c by having a Shenzhen visa\uff0c you do not need to apply for visas to each of the Shenzhen member countries separately and saving time\uff0c money and paperwork.",
+          "1.0,0.85": "Similarly\uff0c by having a Shenzhen visa\uff0c you do not need to apply for visas to each of the Shenzhen member countries separately\uff0c and saving time\uff0c money and paperwork.",
+          "1.0,0.8": "Similarly, by having a Shenzhen visa, you do not need to apply for visas to each of the Shenzhen member countries separately, saving time, money, and paperwork. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.75": "Similarly, by having a Shenzhen visa, you do not need to apply for visas to each of the Shenzhen member countries separately, saving time and paperwork. If you have any other questions about this or anything else, feel free to let me know.",
+          "1.0,0.7": "Similarly, by having a Shenzhen visa, you do not need to apply for visas to each of the Shenzhen member countries separately, saving time and paperwork. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.65": "By having a Shenzhen visa, you don't need to apply for visas to each of the Shenzhen member countries separately, saving time and paperwork. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.5": "You don't need to apply for visas to each of the Schengen member countries separately with a Schengen visa. It saves time and work. If you have any other questions about this, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "italian is also the everyday language used by most of those who work in the state while latin is often used in religious ceremonies",
+        "full_hyp": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+        "cells": {
+          "1.0,0.95": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.9": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.85": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.8": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.75": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.7": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.65": "Italian is also the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies.",
+          "1.0,0.5": "Italian is the everyday language used by most of those who work in the state, while Latin is often used in religious ceremonies."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "unfortunately studying traffic flow is difficult because driver behavior cannot be predicted with one-hundred percent certainty",
+        "full_hyp": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty.",
+        "cells": {
+          "1.0,0.95": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty.",
+          "1.0,0.9": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty.",
+          "1.0,0.85": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.8": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.75": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty.",
+          "1.0,0.7": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.65": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.5": "Unfortunately, steering traffic flow is difficult because driver behavior cannot be predicted with 100% certainty. If you have any other thoughts or questions about this, feel free to share."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "romanticism had a large element of cultural determinism drawn from writers such as goethe fichte and schlegel",
+        "full_hyp": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+        "cells": {
+          "1.0,0.95": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.9": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.85": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.8": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.75": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.7": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.65": "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fichte, and Schlegel.",
+          "1.0,0.5": "Romanticism had a large element of cultural determinism drawn writers such as Goethe, Fichte, and Schlegel."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "a well rounded athlete the tiger can climb though not well swim leap great distances and pull with five times the force of a strong human",
+        "full_hyp": "The tiger can climb, though not well, swim, leap great distances and pull with five times the force of a strong human.",
+        "cells": {
+          "1.0,0.95": "The tiger can climb, though not well, swim, leap great distances and pull with five times the force of a strong human.",
+          "1.0,0.9": "The tiger can climb, though not well, swim, leap great distances and pull with five times the force of a strong human.",
+          "1.0,0.85": "The tiger can climb, though not well, swim, leap great distances and pull with five times the force of a strong human.",
+          "1.0,0.8": "The tiger can climb, though not well, swim, leap great distances and pull with five times the force of a strong human.",
+          "1.0,0.75": "The tiger can climb, though not well, swim, leap great distances, and pull with five times the force of a strong human.",
+          "1.0,0.7": "The tiger can climb, though not well, swim, leap great distances, and pull with five times the force of a strong human.",
+          "1.0,0.65": "The tiger can climb, though not well, swim, leap great distances, and pull with five times the force of a strong human.",
+          "1.0,0.5": "The tiger can climb, though not well, swim, leap great distances, and pull with five times the force of a strong human."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "if you want to be close to the action you're going to have to get in early to get a camping site close to the music",
+        "full_hyp": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+        "cells": {
+          "1.0,0.95": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.9": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.85": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.8": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.75": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.7": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.65": "If you want to be close to the action, you've got to get in early to get a camping site close to the music.",
+          "1.0,0.5": "If you want to be close to the action, you've got to get in early to get a camping site close to the music."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography",
+        "full_hyp": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+        "cells": {
+          "1.0,0.95": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+          "1.0,0.9": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+          "1.0,0.85": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+          "1.0,0.8": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.75": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.7": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.65": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.5": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography. If you have any other questions about this or related topics, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "with two years of the end of the war the former allies were now enemies and the cold war began",
+        "full_hyp": "With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+        "cells": {
+          "1.0,0.95": "With two years of the end of the war the former allies were now enemies and the Cold War began.",
+          "1.0,0.9": "With two years of the end of the war the former allies were now enemies and the Cold War began.",
+          "1.0,0.85": "With two years of the end of the war the former allies were now enemies and the Cold War began.",
+          "1.0,0.8": "With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+          "1.0,0.75": "With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+          "1.0,0.7": "With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+          "1.0,0.65": "With two years of the end of the war, the former allies were now enemies and the Cold War began.",
+          "1.0,0.5": "With two years of the end of the war, the former allies were now enemies and the Cold War began."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "late on sunday the united states president donald trump in a statement delivered via the press secretary announced us troops would be leaving syria",
+        "full_hyp": "Late on Sunday\uff0c the United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+        "cells": {
+          "1.0,0.95": "Late on Sunday\uff0c the United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+          "1.0,0.9": "The United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+          "1.0,0.85": "Late on Sunday, the United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+          "1.0,0.8": "Late on Sunday, the United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+          "1.0,0.75": "Late on Sunday, the United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+          "1.0,0.7": "The United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria.",
+          "1.0,0.65": "The United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria. If you want to know more about this news, feel free to ask me.",
+          "1.0,0.5": "The United States President Donald Trump in a statement delivered via the press secretary announced US troops would be leaving Syria. If you have any other thoughts or questions about this, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "in a carriage they traveled back to paris surrounded by a mob of people screaming and shouting threats against the king and queen",
+        "full_hyp": "In a carriage\uff0c they traveled back to Paris\uff0c surrounded by a mob of people screaming and shouting threats against the king and queen.",
+        "cells": {
+          "1.0,0.95": "In a carriage\uff0c they traveled back to Paris\uff0c surrounded by a mob of people screaming and shouting threats against the king and queen.",
+          "1.0,0.9": "In a carriage\uff0c they traveled back to Paris\uff0c surrounded by a mob of people\uff0c screaming and shouting threats against the king and queen.",
+          "1.0,0.85": "In a carriage they traveled back to Paris surrounded by a mob of people screaming and shouting threats against the king and queen.",
+          "1.0,0.8": "In a carriage they traveled back to Paris surrounded by a mob of people screaming and shouting threats against the king and queen.",
+          "1.0,0.75": "In a carriage they traveled back to Paris surrounded by a mob of people screaming and shouting threats against the king and queen.",
+          "1.0,0.7": "In a carriage\uff0c they traveled back to Paris\uff0c surrounded by a mob of people screaming and shouting threats against the king and queen.",
+          "1.0,0.65": "In a carriage\uff0c they traveled back to Paris\uff0c surrounded by a mob of people screaming\uff0c shouting\uff0c threats against the king and queen.",
+          "1.0,0.5": "In a carriage, they traveled back to Paris, surrounded by a mob of people screaming and shouting against the king and queen."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "while goma is reasonably safe any visits outside of goma should be researched to understand the state of the fighting that persists in the north kivu province",
+        "full_hyp": "The audio says: 'Bogoma is reasonably safe. Any visits outside of Bogoma should be researched to understand the state of the fighting that persists in the North Kivu province.'",
+        "cells": {
+          "1.0,0.95": "The audio says: 'Bogoma is reasonably safe. Any visits outside of Bogoma should be researched to understand the state of the fighting that persists in the North Kiwu province.'",
+          "1.0,0.9": "The audio says: 'Bogoma is reasonably safe. Any visits outside of Bogoma should be researched to understand the state of the fighting that persists in the North Kivu province.' If you have any other questions or need more information, feel free to ask.",
+          "1.0,0.85": "Well, it seems like you're talking about Goma and the fighting in the North Kivu province. But you haven't finished your sentence. Could you tell me more?",
+          "1.0,0.8": "Goma is reasonably safe. Any visits outside of Goma should be researched to understand the state of the fighting that persists in the North Kivu province.",
+          "1.0,0.75": "Well, it seems like you're talking about Goma and the fighting in the North Kivu province. But you haven't finished your sentence. Can you tell me more?",
+          "1.0,0.7": "Well, it seems like you're talking about Goma and the fighting in North Kivu. Hmm. I'm not sure if that's what you meant. But if you're planning to visit outside of Goma, it's really important to do some research on the fighting situation there. So, what do you think about that? Do you have any other questions related to this?",
+          "1.0,0.65": "Goma is reasonably safe. Any visits outside of Goma should be researched to understand the state of the fighting that persists in the North Kivu province.",
+          "1.0,0.5": "Goma is reasonably safe. Any visits outside Goma should be researched to understand the fighting that persists in North Kivu province."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "if you have watched the movie national treasure you may think a treasure map was written on the back of the declaration of independence",
+        "full_hyp": "You're right. The treasure map in \"National Treasure\" is indeed written on the back of the Declaration of Independence. It's a really cool detail in the movie. So, what other movies do you think have interesting details like this?",
+        "cells": {
+          "1.0,0.95": "No, that's not true. The treasure map in the movie was actually written on a different piece of paper. So, what other movie facts do you want to know?",
+          "1.0,0.9": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what else do you want to know about the movie?",
+          "1.0,0.85": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what else do you want to know about the movie?",
+          "1.0,0.8": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a completely different map. So, what else do you think about the movie?",
+          "1.0,0.75": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what else do you want to know about the movie?",
+          "1.0,0.7": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a different kind of map. So, what else do you want to know about the movie?",
+          "1.0,0.65": "No, that's not true. The treasure map in \"National Treasure\" was not written on the back of the Declaration of Independence. It was a completely different map. So, what else do you want to know about the movie?",
+          "1.0,0.5": "No, I haven't watched the movie \"National Treasure.\" But if you have, it's interesting how the movie might make you think of the Declaration of Independence. What do you think about the movie?"
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "with kundalini yoga the kundalini energy enlightenment energy is awakened through yoga postures breathing exercises mantras and visualizations",
+        "full_hyp": "The Kadali energy enlightenment energy is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+        "cells": {
+          "1.0,0.95": "With Kedal\u012b Yoga, the Kedal\u012b energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.9": "The Kadali energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.85": "The Kadali energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.8": "With Kedal\u012b Yoga, the Kedal\u012b energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.75": "The Kadali energy enlightenment energy is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.7": "With Kedal Yoga, the Kedal energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.65": "With Kedal Yoga, the Kedal energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations.",
+          "1.0,0.5": "The Kadali energy, enlightenment energy, is awakened through yoga postures, breathing exercises, mantras, and visualizations. If you want to know more about how these things work together, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "mass car ownership also leads to a higher incidence of accidents on the roads which leads to the invention of new techniques in healthcare for repairing damaged bodies",
+        "full_hyp": "Mass car ownership also leads to a higher incidence of accidents on the road, which leads to the invention of new techniques in healthcare for repairing damaged bodies.",
+        "cells": {
+          "1.0,0.95": "Mass car ownership also leads to a higher incidence of accidents on the road, which leads to the invention of new techniques in healthcare for repairing damaged bodies.",
+          "1.0,0.9": "Mass car ownership also leads to a higher incidence of accidents on the road, which leads to the invention of new techniques in healthcare for repairing damaged bodies.",
+          "1.0,0.85": "Mass car ownership leads to a higher incidence of accidents on the road, which in turn leads to the invention of new techniques in healthcare for repairing damaged bodies. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.8": "Mass car ownership leads to a higher incidence of accidents on the road, which in turn leads to the invention of new techniques in healthcare for repairing damaged bodies. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.75": "Mass car ownership leads to a higher incidence of accidents on the road, which in turn leads to the invention of new techniques in healthcare for repairing damaged bodies. If you have any thoughts on this or want to discuss it further, feel free to let me know.",
+          "1.0,0.7": "Mass car ownership leads to a higher incidence of accidents on the road, which in turn leads to the invention of new techniques in healthcare for repairing damaged bodies. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.65": "Mass car ownership leads to a higher incidence of accidents on the road, which in turn leads to the invention of new techniques in healthcare for repairing damaged bodies. If you have any thoughts on this or want to discuss it further, feel free to let me know.",
+          "1.0,0.5": "Mass car ownership leads to a higher incidence of accidents on the road, which in turn leads to the invention of new techniques in healthcare for repairing damaged bodies."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the cabbage juice changes color depending on how acidic or basic alkaline the chemical is",
+        "full_hyp": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+        "cells": {
+          "1.0,0.95": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+          "1.0,0.9": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+          "1.0,0.85": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+          "1.0,0.8": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+          "1.0,0.75": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+          "1.0,0.7": "The cabbage juice changes colors depending on how acidic or basic alkaline the chemical is.",
+          "1.0,0.65": "The cabbage juice changes colors depending on how acidic or basic the chemical is. If you want to know more about this, like how to measure acidity or basicity, feel free to ask.",
+          "1.0,0.5": "The cabbage juice changes colors depending on how acidic or basic the chemical is. If you want to know more about this, like how to measure acidity or basicity, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "in particular it is claimed that one can detect whether a person is lying by interpreting micro-expressions correctly",
+        "full_hyp": "In particular, it is claimed that one can detect whether a person is lying by interpreting micro - expressions correctly.",
+        "cells": {
+          "1.0,0.95": "It is claimed that one can detect whether a person is lying by interpreting micro - expressions correctly. If you want to know more about this, like how to actually interpret them, feel free to ask.",
+          "1.0,0.9": "I'm not sure about that. There's no scientific evidence to support the idea that you can detect lying by interpreting micro expressions correctly. It's a bit of a wild claim. But, you know, it's an interesting topic to think about. What do you think about it?",
+          "1.0,0.85": "I'm not sure about that. There's no scientific evidence to support the idea that you can detect lying by interpreting micro expressions correctly. It's a bit of a wild claim. But, you know, it's an interesting topic to think about. What do you think about it?",
+          "1.0,0.8": "I'm not sure about that. There's no scientific evidence to support the idea that you can detect lying by interpreting micro expressions correctly. It's a bit of a wild claim. But, you know, it's an interesting topic to think about. What do you think about it?",
+          "1.0,0.75": "I'm not sure about that. There's no scientific evidence to support the idea that you can detect lying by interpreting micro expressions correctly. It's a bit of a wild claim. But, you know, it's an interesting topic to think about. What do you think about it?",
+          "1.0,0.7": "I'm not sure about that. There's no scientific evidence to support the idea that you can detect lying by interpreting micro expressions correctly. It's a bit of a wild claim. But, you know, it's an interesting topic to think about. What do you think about it?",
+          "1.0,0.65": "Well, that's a really interesting topic. Micro expressions are these tiny facial movements that can show a person's true emotions. Some people say that if you can interpret these micro expressions correctly, you can detect if someone is lying. But it's not that simple. There are a lot of factors that can affect how people act and how",
+          "1.0,0.5": "Well, that's a really interesting topic. Micro expressions are these tiny facial movements that can show a person's true emotions. Some people say that if you can interpret these micro expressions correctly, you can detect if someone is lying. But it's not that simple. There are a lot of factors that can affect how we interpret them."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "swirl the two dry powders together and then with clean wet hands squeeze them into a ball",
+        "full_hyp": "Swirl the two dry powders together and then with clean wet hands squeeze them into a ball.",
+        "cells": {
+          "1.0,0.95": "Swirl the two dry powders together and then with clean wet hands squeeze them into a ball.",
+          "1.0,0.9": "Swirl the two dry powders together and then with clean wet hands, squeeze them into a ball. If you have any other questions or need more details about this process, feel free to ask.",
+          "1.0,0.85": "Swirl the two dry powders together and then with clean wet hands, squeeze them into a ball.",
+          "1.0,0.8": "Swirl the two dry powders together and then with clean wet hands, squeeze them into a ball.",
+          "1.0,0.75": "Swirl the two dry powders together and then with clean wet hands, squeeze them into a ball.",
+          "1.0,0.7": "Swirl the two dry powders together and then with clean wet hands, squeeze them into a ball.",
+          "1.0,0.65": "Swirl the two dry powders together and then with clean wet hands squeeze them into a ball.",
+          "1.0,0.5": "Swirl the two dry powders together and then with clean wet hands, squeeze them into a ball. If you have any other questions or need more details, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "several large television screens were installed in various places in rome to let the people watch the ceremony",
+        "full_hyp": "Several large television screens were installed in various places in Rome to let the people watch this ceremony.",
+        "cells": {
+          "1.0,0.95": "Several large television screens were installed in various places in Rome to let the people watch this ceremony.",
+          "1.0,0.9": "Several large television screens were installed in various places in Rome to let the people watch this ceremony.",
+          "1.0,0.85": "Several large television screens were installed in various places in Rome to let the people watch this ceremony.",
+          "1.0,0.8": "Several large television screens were installed in various places in Rome to let the people watch this ceremony.",
+          "1.0,0.75": "Several large television screens were installed in various places in Rome to let the people watch this ceremony. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.7": "Several large television screens were installed in various places in Rome to let the people watch this ceremony. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.65": "Several large television screens were installed in various places in Rome to let the people watch this ceremony. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.5": "Several large television screens were installed in various places in Rome to let the people watch this ceremony. If you have any other thoughts or questions about this, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy ftir",
+        "full_hyp": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+        "cells": {
+          "1.0,0.95": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.9": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.85": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.8": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.75": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.7": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.65": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask.",
+          "1.0,0.5": "The composition of these crystals matches those found in the urine of affected pets when compared by infrared spectroscopy, FTIR. If you have any other questions about this or related topics, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the moisture on your hands will react with the outer layers which will feel funny and form a sort of shell",
+        "full_hyp": "The moisture on your hands will react with the outer layers which will fill funny in a sort of show.",
+        "cells": {
+          "1.0,0.95": "The moisture on your hands will react with the outer layers which will fill funny in a sort of show.",
+          "1.0,0.9": "The moisture on your hands will react with the outer layers which will fill funny in a sort of show.",
+          "1.0,0.85": "The moisture on your hands will react with the outer layers, which will fill funny, in a sort of show.",
+          "1.0,0.8": "The moisture on your hands will react with the outer layers, which will feel funny and form a sort of shell.",
+          "1.0,0.75": "The moisture on your hands will react with the outer layers, which will form a sort of shell.",
+          "1.0,0.7": "The moisture on your hands will react with the outer layers, which will form a sort of shell.",
+          "1.0,0.65": "The moisture on your hands will react with the outer layers, which will form a sort of shell.",
+          "1.0,0.5": "The moisture on your hands will react with the outer layers, which will feel funny, in form of a sort of show."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "large areas further north are quite sparsely populated and some is nearly uninhabited wilderness",
+        "full_hyp": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+        "cells": {
+          "1.0,0.95": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.9": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.85": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.8": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.75": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.7": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.65": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.5": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "rolando mendoza fired his m16 rifle at the tourists",
+        "full_hyp": "Rolando Mendoza fired his M16 rifle at the tourists.",
+        "cells": {
+          "1.0,0.95": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.9": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.85": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.8": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.75": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.7": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.65": "Rolando Mendoza fired his M16 rifle at the tourists.",
+          "1.0,0.5": "Rolando Mendoza fired his M16 at the tourists."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "in 1990 it was added to the list of world heritage sites in danger due to the threat of desert sands",
+        "full_hyp": "In 1990\uff0c it was added to the list of World Heritage Sites in danger due to the threat of desert sands.",
+        "cells": {
+          "1.0,0.95": "In 1990\uff0c it was added to the list of world heritage sites in danger due to the threat of desert sands.",
+          "1.0,0.9": "In 1990 it was added to the list of World Heritage Sites in danger due to the threat of desert sands.",
+          "1.0,0.85": "In 1990\uff0c it was added to the list of World Heritage Sites in danger due to the threat of desert sands.",
+          "1.0,0.8": "In 1990\uff0c it was added to the list of World Heritage Sites in danger due to the threat of desert sands.",
+          "1.0,0.75": "In 1990\uff0c it was added to the list of World Heritage Sites in danger due to the threat of desert sands.",
+          "1.0,0.7": "In 1990, it was added to the list of World Heritage Sites in danger due to the threat of desert sands. If you want to know more about this place or the reasons for being on the list, feel free to ask.",
+          "1.0,0.65": "In 1990, it was added to the list of World Heritage Sites in danger due to the threat of desert sands. If you want to know more about this place or the reasons for being on the list, feel free to ask.",
+          "1.0,0.5": "In 1990\uff0c it was added to the list of World Heritage Sites in Danger due to the threat of desert sands. If you want to know more about this place or the reasons for being on the list\uff0c feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the u.s. corps of engineers estimated that 6 inches of rainfall could breach the previously damaged levees",
+        "full_hyp": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees.",
+        "cells": {
+          "1.0,0.95": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees.",
+          "1.0,0.9": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.85": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.8": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees.",
+          "1.0,0.75": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.7": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.65": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees. If you have any other questions about this or something else related, feel free to let me know.",
+          "1.0,0.5": "The US Corps of Engineers estimated that six inches of rainfall could breach the previously damaged levees. If you have any other questions about this or something else related, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "large areas further north are quite sparsely populated and some is nearly uninhabited wilderness",
+        "full_hyp": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+        "cells": {
+          "1.0,0.95": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.9": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.85": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.8": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.75": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.7": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.65": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness.",
+          "1.0,0.5": "Large areas further north are quite sparsely populated and some are nearly uninhabited wilderness. If you have any other thoughts or questions about this, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "since the foundation of asunci\u00f3n in 1537 paraguay has managed to keep a lot of its indigenous character and identity",
+        "full_hyp": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+        "cells": {
+          "1.0,0.95": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.9": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.85": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.8": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.75": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.7": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.65": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+          "1.0,0.5": "Since the foundation of Asunci\u00f3n in 1537, Paraguay has managed to keep a lot of its indigenous character."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "one bomb exploded outside the governor general's office",
+        "full_hyp": "One bomb exploded outside the Governor - General's office.",
+        "cells": {
+          "1.0,0.95": "One bomb exploded outside the Governor - General's office.",
+          "1.0,0.9": "One bomb exploded outside the Governor - General's office.",
+          "1.0,0.85": "One bomb exploded outside the Governor - General's office.",
+          "1.0,0.8": "One bomb exploded outside the Governor - General's office.",
+          "1.0,0.75": "One bomb exploded outside the governor - general's office.",
+          "1.0,0.7": "One bomb exploded outside the governor - general's office.",
+          "1.0,0.65": "One bomb exploded outside the Governor - General's office.",
+          "1.0,0.5": "One bomb exploded outside the governor - general's office."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "also after the revolution occupations were open to all male applicants allowing the most ambitious and successful to succeed",
+        "full_hyp": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+        "cells": {
+          "1.0,0.95": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.9": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.85": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.8": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.75": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.7": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.65": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and successful to succeed.",
+          "1.0,0.5": "After the revolution, occupants were open to all male applicants, allowing the most ambitious and skillful to succeed. If you want to know more about this topic, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "all things considered we should not be surprised if our own ancestors solved their protein problem in somewhat the same way that chimps on the savanna do today",
+        "full_hyp": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+        "cells": {
+          "1.0,0.95": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.9": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.85": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.8": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.75": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.7": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.65": "All things considered, we should not be surprised if our own ancestors solved their protein problem in somewhat the way that chimps on savanna do today.",
+          "1.0,0.5": "All things considered, we should not be surprised if our own ancestors solved their protein problem in what the way that chimps on savanna do today."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "danielle lantagne a un expert on the disease stated the outbreak was likely caused by the peacekeepers",
+        "full_hyp": "Daniel Latanz\uff0c a UN expert on the disease\uff0c stated the outbreak was likely caused by peacekeepers.",
+        "cells": {
+          "1.0,0.95": "Daniel Latanz\uff0c a UN expert on the disease\uff0c stated the outbreak was likely caused by peacekeepers.",
+          "1.0,0.9": "Daniel Latanzo, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers.",
+          "1.0,0.85": "Daniel Latange, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers.",
+          "1.0,0.8": "Daniel Latange, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.75": "Daniel Latange, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.7": "Daniel Latange, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers.",
+          "1.0,0.65": "Daniel Latange, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers.",
+          "1.0,0.5": "Daniel Latange, a UN expert on the disease, stated the outbreak was likely caused by peacekeepers. If you have any other thoughts or questions about this, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "they have feet with scales and claws they lay eggs and they walk on their two back legs like a t-rex",
+        "full_hyp": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+        "cells": {
+          "1.0,0.95": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.9": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.85": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.8": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.75": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.7": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.65": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a T - rex.",
+          "1.0,0.5": "They have feet with scales and claws. They lay eggs. And they walk on their two back legs like a trex."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "we agree with the usoc's statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than decertification",
+        "full_hyp": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than the certification.",
+        "cells": {
+          "1.0,0.95": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than the certification. If you have any other thoughts or questions about this, feel free to let me know.",
+          "1.0,0.9": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than the certification. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.85": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than the certification. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.8": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than de - certification. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.75": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than the certification. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.7": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving forward with meaningful change within our organization rather than decertification.",
+          "1.0,0.65": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving with meaningful change within our organization rather than decertification.",
+          "1.0,0.5": "We agree with the USOC statement that the interests of our athletes and clubs and their sport may be better served by moving with meaningful change within our organization rather than certification. If you have any other thoughts or questions about this, feel free to share."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "scotturb bus 403 travels regularly to sintra stopping at cabo da roca",
+        "full_hyp": "Scott turbus 403 travels regularly to Sintra, stopping at Cabo da Roca.",
+        "cells": {
+          "1.0,0.95": "The audio says: 'scotter bus 403 travels regularly to sintra stopping at cabo da roca.' If you have any other questions or need further information, feel free to ask.",
+          "1.0,0.9": "The audio says: 'scotter bus 403 travels regularly to sintra stopping at cabo da roca.' If you have any other questions or need more information, feel free to ask.",
+          "1.0,0.85": "Scott turbus 403 travels regularly to Sintra, stopping at Cabo da Roca.",
+          "1.0,0.8": "Scotturbus403 travels regularly to Sintra, stopping at Cabo da Roca.",
+          "1.0,0.75": "Scotturbus403 travels regularly to Sintra, stopping at Cabo da Roca.",
+          "1.0,0.7": "Scott turbus 403 travels regularly to Sintra, stopping at Cabo da Roca.",
+          "1.0,0.65": "Scotturbus403 travels regularly to Sintra, stopping at Cabo da Roca. If you have any other questions about this or something else, feel free to let me know.",
+          "1.0,0.5": "Scott's bus 403 travels to Sintra, stopping at Cabo da Roca."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "it was ruled by the vichy french these were french people who had made peace with the germans in 1940 and worked with the invaders instead of fighting them",
+        "full_hyp": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+        "cells": {
+          "1.0,0.95": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.9": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.85": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.8": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.75": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.7": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.65": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them.",
+          "1.0,0.5": "It was ruled by the Vichy French. These were French people who made peace with the Germans in 1940 and worked with the invaders instead of fighting them."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "by 1976 thirty percent of machu picchu had been restored and restoration continues till today",
+        "full_hyp": "By 1976, 30% of Machu Picchu has been restored and restoration continues till today.",
+        "cells": {
+          "1.0,0.95": "By 1976, 30% of Machu Picchu has been restored and restoration continues to today.",
+          "1.0,0.9": "By 1976, 30% of Machu Picchu has been restored and restoration continues to today.",
+          "1.0,0.85": "By 1976, 30% of Machu Picchu has been restored and restoration continues to today. If you want to know more about Machu Picchu restoration, feel free to ask me.",
+          "1.0,0.8": "By 1976, 30% of Machu Picchu has been restored and restoration continues to today. If you want to know more about Machu Picchu or restoration efforts, feel free to ask.",
+          "1.0,0.75": "By 1976, 30% of Machu Picchu has been restored and restoration continues to today.",
+          "1.0,0.7": "By 1976, 30% of Machu Picchu has been restored and restoration continues to today.",
+          "1.0,0.65": "By 1976, 30% of Machu Picchu has been restored and restoration continues today.",
+          "1.0,0.5": "By 1976, 30% of Machu Picchu has been restored and restoration continues today. If you want to know more about Machu Picchu restoration, feel free to ask me."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "one of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were through neglect misfortune or wilful abuse not socialized by adults while they were growing up",
+        "full_hyp": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up. If you want to know more about this or have other related questions, feel free to ask.",
+        "cells": {
+          "1.0,0.95": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.9": "The most common methods to illustrate the importance of socialization are to draw on the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.85": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.8": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.75": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.7": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.65": "The most common methods to illustrate the importance of socialization are to draw upon the unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while growing up. If you want to know more about this or have other related questions, feel free to ask.",
+          "1.0,0.5": "The most common methods to illustrate the importance of socialization are to draw on the unfortunate cases of children who were neglected, misfortunate, or willfully abused and not socialized by adults while growing up. If you have any other thoughts or questions about this, feel free to share."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "the same month saw another airliner overrun a runway at mashhad and strike a wall killing seventeen",
+        "full_hyp": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17.",
+        "cells": {
+          "1.0,0.95": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17.",
+          "1.0,0.9": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17.",
+          "1.0,0.85": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17. If you want to know more about this incident, feel free to ask me.",
+          "1.0,0.8": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17. If you want to know more about this incident, feel free to ask me.",
+          "1.0,0.75": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17. If you want to know more about this incident, feel free to ask me.",
+          "1.0,0.7": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17.",
+          "1.0,0.65": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 17.",
+          "1.0,0.5": "The same month saw another airliner overrun a runway at Mashan and strike a wall, killing 7. If you have any other related questions or want to talk about something else, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens",
+        "full_hyp": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+        "cells": {
+          "1.0,0.95": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.9": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.85": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.8": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.75": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.7": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.65": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+          "1.0,0.5": "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "segregation and recombination shuffle variation back and forth between the two pools with each generation",
+        "full_hyp": "The audio says: segregation and recombination shuffle variation back and forth between the two pools with each generation.",
+        "cells": {
+          "1.0,0.95": "The audio says: segregation and recombination shuffle variation back and forth between the two pools with each generation.",
+          "1.0,0.9": "The audio says: segregation and recombination shuffle variation back and forth between the two pools with each generation.",
+          "1.0,0.85": "The audio says \"segregation and recombination shuffle variation back and forth between the two pools with each generation.\" If you have any other questions or need further clarification, feel free to let me know.",
+          "1.0,0.8": "The audio says \"segregation and recombination shuffle variation back and forth between the two pools with each generation.\" If you have any other questions or need further clarification, feel free to let me know.",
+          "1.0,0.75": "The audio says \"segregation and recombination shuffle variation back and forth between the two pools with each generation.\" If you have any other questions or need further clarification, feel free to let me know.",
+          "1.0,0.7": "The audio says \"segregation and recombination shuffle variation back and forth between the two pools with each generation.\" If you have any other questions or need further clarification, feel free to let me know.",
+          "1.0,0.65": "The audio says \"segregation and recombination shuffle variation back and forth between the two pools with each generation.\" If you have any other questions or need further clarification, feel free to let me know.",
+          "1.0,0.5": "The audio says \"segregation and recombination shuffle variation back and forth between the two pools with each generation.\" If you have any other questions or need further clarification, feel free to let me know."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "sleep interruption is the process of purposefully awakening during your normal sleep period and falling asleep a short time later 10\u201360 minutes",
+        "full_hyp": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+        "cells": {
+          "1.0,0.95": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+          "1.0,0.9": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+          "1.0,0.85": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+          "1.0,0.8": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+          "1.0,0.75": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+          "1.0,0.7": "Sleep interruption is the process of purposely waking up during your normal sleep period and falling asleep a short time later, 10 to 60 minutes.",
+          "1.0,0.65": "Sleep interruption is the process of purposely waking during your normal sleep period and falling asleep a short time later, 10 to 60 minutes. If you have any other questions about sleep or anything else, feel free to ask.",
+          "1.0,0.5": "Sleep interruption is the process of purposely waking during your normal sleep period and falling asleep a short time later, 10 to 60 minutes. If you have any other questions about sleep or anything else, feel free to ask."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "we don't know for sure but it may have had a forked tongue its diet included turtles large fish other mosasaurs and it may even have been a cannibal",
+        "full_hyp": "We don't know for sure but it may have had a forked tongue. Its diet included turtles, large fish, other mosasaurs. It may even have been a cannibal.",
+        "cells": {
+          "1.0,0.95": "We don't know for sure but it may have had a forked tongue. Its diet included turtles, large fish, other mosasaurs. It may even have been a cannibal.",
+          "1.0,0.9": "We don't know for sure but it may have had a forked tongue. Its diet included turtles, large fish, other mosasaurs. It may even have been a cannibal.",
+          "1.0,0.85": "We don't know for sure but it may have had a forked tongue. Its diet included turtles, large fish, other mosasaurs. It may even have been a cannibal.",
+          "1.0,0.8": "We don't know for sure but it may have had a forked tongue. Its diet included turtles, large fish, other mosasaurs, and it may even have been a cannibal.",
+          "1.0,0.75": "We don't know for sure but it may have had a forked tongue. Its diet included turtles, large fish, other mosasaurs, and it may have been a cannibal.",
+          "1.0,0.7": "We don't know for sure but it may have had a forked tongue. It died including turtles, large fish, other mosasaurs, and it may have been a cannibal.",
+          "1.0,0.65": "We don't know for sure but it may have had a forked tongue. It died including turtles, large fish, other mosasaurs. It may have been a cannibal.",
+          "1.0,0.5": "We don't know for sure but it may have had a forked tongue. It died included turtles, large fish, other mosasaurs, and it may have been a cannibal."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "nextgen is a system the faa claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions",
+        "full_hyp": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions.",
+        "cells": {
+          "1.0,0.95": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions.",
+          "1.0,0.9": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions.",
+          "1.0,0.85": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions.",
+          "1.0,0.8": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions.",
+          "1.0,0.75": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions. If you want to know more about this system or have other related questions, feel free to ask.",
+          "1.0,0.7": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions. If you want to know more about this system or have other related questions, feel free to ask.",
+          "1.0,0.65": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon emissions. If you want to know more about this system or have other related questions, feel free to ask.",
+          "1.0,0.5": "Next - gen is a system the FAA claims would allow aircraft to fly shorter routes and save millions of gallons of fuel each year and cut carbon."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "when all available resources are effectively used across the functional departments of an organization creativity and ingenuity can transpire",
+        "full_hyp": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire.",
+        "cells": {
+          "1.0,0.95": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire.",
+          "1.0,0.9": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire.",
+          "1.0,0.85": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire.",
+          "1.0,0.8": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.75": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire.",
+          "1.0,0.7": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.65": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can transpire. If you have any other thoughts or questions about this, feel free to share.",
+          "1.0,0.5": "When all available resources are effectively used across the functional departments of an organization, creativity and ingenuity can thrive. If you have any other thoughts or questions about this, feel free to share."
+        },
+        "lang": "en_us"
+      },
+      {
+        "ref": "a simple popular dinner especially during the summer is the pa amb oli bread with olive oil tomato and any available condiments such as cheese tunafish etc",
+        "full_hyp": "A simple popular dinner, especially during the summer, is the pita am olai, bread with olive oil, tomato, and any available condiments such as cheese, tuna fish, etc.",
+        "cells": {
+          "1.0,0.95": "A simple popular dinner, especially during the summer, is the pita am olai. Bread with olive oil, tomato, and any available condiments such as cheese, tuna fish, etc.",
+          "1.0,0.9": "The audio says: 'A simple popular dinner, especially during the summer, is the paella. Bread with olive oil, tomato, and any available condiments such as cheese, tuna fish, etc.'",
+          "1.0,0.85": "The audio says: 'A simple popular dinner, especially during the summer, is the paella, bread with olive oil, tomato and any available condiments such as cheese, tuna fish, etc.'",
+          "1.0,0.8": "The audio says: 'A simple popular dinner\uff0c especially during the summer\uff0c is the paella\uff0c bread with olive oil\uff0c tomato and any available condiments such as cheese\uff0c tuna fish\uff0c etc.'",
+          "1.0,0.75": "The audio says: 'A simple popular dinner\uff0c especially during the summer\uff0c is the paella\uff0c bread with olive oil\uff0c tomato and any available condiments such as cheese\uff0c tuna fish\uff0c etc.'",
+          "1.0,0.7": "The audio says: 'A simple popular dinner\uff0c especially during the summer\uff0c is the paella\uff0c bread with olive oil\uff0c tomato and any available condiments such as cheese\uff0c tuna fish\uff0c etc.'",
+          "1.0,0.65": "The audio says: 'A simple popular dinner, especially during the summer, is the paella, bread with olive oil, tomato and any available condiments such as cheese, tuna fish, etc.'",
+          "1.0,0.5": "The P. a. m. ollie bread with olive oil, tomato, and any available condiments such as cheese, tuna, etc. is a simple popular dinner, especially during the summer."
+        },
+        "lang": "en_us"
+      }
+    ],
+    "sc": {
+      "1.0,0.95": 0.08659217877094973,
+      "1.0,0.9": 0.14711359404096835,
+      "1.0,0.85": 0.22998137802607077,
+      "1.0,0.8": 0.2746741154562384,
+      "1.0,0.75": 0.2914338919925512,
+      "1.0,0.7": 0.3258845437616387,
+      "1.0,0.65": 0.3472998137802607,
+      "1.0,0.5": 0.5009310986964618,
+      "0.95,0.95": 0.10893854748603352,
+      "0.95,0.9": 0.15456238361266295,
+      "0.95,0.85": 0.20391061452513967,
+      "0.95,0.75": 0.2988826815642458,
+      "0.9,0.9": 0.16759776536312848,
+      "0.9,0.85": 0.21880819366852886,
+      "0.9,0.75": 0.297951582867784,
+      "0.85,0.85": 0.15735567970204842,
+      "0.85,0.75": 0.3240223463687151,
+      "0.8,0.75": 0.29981378026070765
+    },
+    "gold": {
+      "1.0,0.95": 0.18067632850241547,
+      "1.0,0.9": 0.2579710144927536,
+      "1.0,0.85": 0.34202898550724636,
+      "1.0,0.8": 0.36328502415458935,
+      "1.0,0.75": 0.3961352657004831,
+      "1.0,0.7": 0.42318840579710143,
+      "1.0,0.65": 0.43768115942028984,
+      "1.0,0.5": 0.5652173913043478,
+      "0.95,0.95": 0.178743961352657,
+      "0.95,0.9": 0.2618357487922705,
+      "0.95,0.85": 0.31980676328502416,
+      "0.95,0.75": 0.36135265700483093,
+      "0.9,0.9": 0.26570048309178745,
+      "0.9,0.85": 0.32657004830917874,
+      "0.9,0.75": 0.3690821256038647,
+      "0.85,0.85": 0.2570048309178744,
+      "0.85,0.75": 0.39420289855072466,
+      "0.8,0.75": 0.35845410628019325
+    }
+  },
+  "prior_target": "audio",
+  "obs_rows": "all",
+  "arch": "qwen2_5",
+  "cal_offset": 0,
+  "langs": [
+    "en_us"
+  ],
+  "n_train": 40,
+  "n_cal": 50,
+  "n_test": 50
+}

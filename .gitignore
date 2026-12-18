@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# outputs, caches and benchmark data that core/env.sh puts under the repository root
+/results/
+/hf_cache/
+/data/
+/weights/
